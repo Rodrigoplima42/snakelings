@@ -1,0 +1,5 @@
+Depois de a = b, as duas valem "café", e o "chá" sumiu.
+~
+Junte as duas linhas em uma só, com vírgulas dos dois lados do =
+~
+Troque as duas linhas por: a, b = b, a

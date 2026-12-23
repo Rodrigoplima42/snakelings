@@ -1,0 +1,5 @@
+A lista saiu numerada a partir do 0.
+~
+Diga ao enumerate por onde começar.
+~
+A linha certa é: for numero, tarefa in enumerate(tarefas, start=1):

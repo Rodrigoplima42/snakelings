@@ -1,0 +1,7 @@
+Depois do 0 vem o -1, o -2... A função nunca para de se chamar.
+~
+Antes do return, coloque um if que trata o caso em que n é 0.
+~
+Troque o TODO por:
+if n == 0:
+    return 0

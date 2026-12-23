@@ -1,0 +1,5 @@
+Na última linha, sum já não é mais a função: virou o número 30.
+~
+Dê outro nome à variável, em todos os lugares em que ela aparece. A última linha fica como está.
+~
+Troque a variável sum por total.

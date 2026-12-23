@@ -1,0 +1,5 @@
+O dicionário não tem o método add. O conjunto tem.
+~
+Crie um conjunto vazio, e não um dicionário vazio.
+~
+A linha certa é: vistos = set()

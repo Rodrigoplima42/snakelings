@@ -1,0 +1,5 @@
+Com letra minúscula, o Python acha que são nomes de variáveis.
+~
+Compare com a lista do comentário e corrija as duas linhas.
+~
+Use ligado = True e vencedor = None

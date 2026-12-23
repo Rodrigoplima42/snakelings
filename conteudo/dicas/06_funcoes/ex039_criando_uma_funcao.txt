@@ -1,0 +1,7 @@
+O programa chama saudar, mas essa função ainda não existe.
+~
+Siga o modelo do comentário, trocando o nome e o texto.
+~
+Escreva, no lugar do TODO:
+def saudar():
+    print("Bom dia!")

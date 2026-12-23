@@ -1,0 +1,5 @@
+append devolve None, e foi isso que ficou guardado em compras.
+~
+Chame o método sozinho na linha.
+~
+A linha certa é: compras.append("café")

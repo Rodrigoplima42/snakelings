@@ -1,0 +1,5 @@
+Compare o que saiu com o esperado e procure o formato certo no comentário.
+~
+O preço precisa de duas casas decimais. O código, de zeros na frente.
+~
+Use {preco:.2f} e {codigo:04}

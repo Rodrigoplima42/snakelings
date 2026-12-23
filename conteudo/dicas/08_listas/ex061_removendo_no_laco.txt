@@ -1,0 +1,5 @@
+Quando o 3 sai, o 4 ocupa o lugar dele, e o for já passou desse lugar.
+~
+Crie uma lista vazia antes do laço e acrescente nela só as notas a partir de 5.
+~
+Use boas = [] antes, boas.append(nota) dentro de um if nota >= 5: e notas = boas depois do laço.

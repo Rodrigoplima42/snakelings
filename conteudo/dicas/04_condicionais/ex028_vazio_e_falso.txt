@@ -1,0 +1,5 @@
+"Bia" vale como verdadeiro em uma condição, mas não é igual ao valor True.
+~
+Deixe só o nome na condição, sem comparar com nada.
+~
+A linha certa é: if nome:

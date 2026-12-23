@@ -1,0 +1,5 @@
+O 8 apareceu na tela, mas a função devolveu None.
+~
+Troque o print pela palavra que devolve um valor.
+~
+A linha certa é: return numero * 2

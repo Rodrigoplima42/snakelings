@@ -1,0 +1,5 @@
+A conta não dá exatamente 0.3, então == responde False.
+~
+Troque a comparação com == pela função do comentário.
+~
+A linha certa é: deu_certo = math.isclose(soma, 0.3)

@@ -1,0 +1,5 @@
+O método já monta o texto certo, mas o print não o encontra.
+~
+O Python procura por um nome exato, com dois _ de cada lado.
+~
+Troque o nome do método de texto para __str__

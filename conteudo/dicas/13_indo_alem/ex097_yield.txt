@@ -1,0 +1,5 @@
+O return encerra a função já na primeira volta e devolve só o 3.
+~
+Troque a palavra que encerra pela que entrega e continua.
+~
+A linha certa é: yield n

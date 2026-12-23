@@ -1,0 +1,5 @@
+Com que caractere o nome da variável começa?
+~
+Escolha um nome que comece com uma letra, e troque nos dois lugares.
+~
+Por exemplo, segundo_lugar.

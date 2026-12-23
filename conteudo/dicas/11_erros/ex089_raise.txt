@@ -1,0 +1,7 @@
+Sacar 500 de 100 deveria dar erro, mas a função deixou o saldo negativo.
+~
+Use um if e, dentro dele, raise.
+~
+Troque o TODO por:
+if valor > saldo:
+    raise ValueError("saldo insuficiente")

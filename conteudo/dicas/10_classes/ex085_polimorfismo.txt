@@ -1,0 +1,5 @@
+O Gato usou o falar de Animal, porque não tem um próprio.
+~
+O método do Gato está com outro nome.
+~
+Troque miar por falar.

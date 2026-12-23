@@ -1,0 +1,5 @@
+O programa usa duas variáveis, mas só uma delas foi criada.
+~
+Crie idade antes do print, do mesmo jeito que nome.
+~
+Acrescente, abaixo de nome: idade = 20

@@ -1,0 +1,5 @@
+O for tentou repartir a chave "Ana" em duas variáveis.
+~
+Peça ao dicionário os pares.
+~
+A linha certa é: for nome, idade in idades.items():

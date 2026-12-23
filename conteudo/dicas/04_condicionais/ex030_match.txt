@@ -1,0 +1,7 @@
+Quando nenhum case serve, a função termina sem devolver nada, e isso dá None.
+~
+Acrescente um case que pega o que sobrou.
+~
+Troque o TODO por:
+case _:
+    return 0

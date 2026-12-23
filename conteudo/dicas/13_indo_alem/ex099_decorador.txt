@@ -1,0 +1,5 @@
+A função original roda, mas o que ela devolve se perde no caminho.
+~
+A função nova precisa devolver o que a original devolveu.
+~
+A linha certa é: return funcao(*args)

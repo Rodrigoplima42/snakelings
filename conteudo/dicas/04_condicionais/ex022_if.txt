@@ -1,0 +1,5 @@
+Releia o comentário: com o que termina a linha do if?
+~
+Faltam os dois pontos.
+~
+A linha certa é: if temperatura > 30:

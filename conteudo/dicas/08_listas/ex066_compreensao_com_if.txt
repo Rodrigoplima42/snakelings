@@ -1,0 +1,5 @@
+A lista saiu inteira: falta dizer quais números interessam.
+~
+Um número é par quando o resto da divisão por 2 é 0.
+~
+A linha certa é: pares = [n for n in numeros if n % 2 == 0]

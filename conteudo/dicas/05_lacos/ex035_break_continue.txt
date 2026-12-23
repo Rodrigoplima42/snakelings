@@ -1,0 +1,5 @@
+O que deve acontecer no zero? E no número negativo? Compare com a lista do comentário.
+~
+O break e o continue estão trocados.
+~
+Use break quando numero == 0 e continue quando numero < 0.

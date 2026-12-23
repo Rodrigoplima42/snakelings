@@ -1,0 +1,5 @@
+O primeiro está na posição 0, e o segundo, na 1.
+~
+O terceiro está na posição 2.
+~
+A linha certa é: terceiro = podio[2]

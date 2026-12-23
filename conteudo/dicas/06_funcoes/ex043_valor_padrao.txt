@@ -1,0 +1,5 @@
+O parâmetro que tem valor padrão está antes do que não tem.
+~
+Inverta a ordem dos dois parâmetros.
+~
+A linha certa é: def saudar(nome, saudacao="Olá"):

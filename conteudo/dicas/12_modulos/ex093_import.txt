@@ -1,0 +1,5 @@
+O programa usa math.sqrt, mas em nenhum lugar diz que precisa do módulo math.
+~
+Troque o TODO por um import, como no exemplo do comentário.
+~
+A linha certa é: import math

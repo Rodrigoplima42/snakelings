@@ -1,0 +1,5 @@
+Não existe 3.4 caixas cheias.
+~
+Use a divisão que fica só com a parte inteira.
+~
+A linha certa é: caixas = ovos // 5

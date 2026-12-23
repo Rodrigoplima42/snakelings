@@ -1,0 +1,5 @@
+14 / 2 dá 7, que não é 0. A pergunta certa é quanto sobra.
+~
+Troque a divisão pelo operador de resto.
+~
+A linha certa é: par = numero % 2 == 0

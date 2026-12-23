@@ -1,0 +1,5 @@
+triplo() chama a função na hora, e sem dar o número de que ela precisa.
+~
+Passe a função sem chamá-la: só o nome.
+~
+A linha certa é: resultado = aplicar([1, 2, 3], triplo)

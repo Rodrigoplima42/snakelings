@@ -1,0 +1,5 @@
+Os dois métodos fizeram o trabalho deles, mas o resultado foi jogado fora.
+~
+Guarde o resultado de cada um de volta em cupom.
+~
+Use cupom = cupom.strip() e cupom = cupom.upper()

@@ -1,0 +1,5 @@
+Com or, basta uma das duas condições, e 15 é mesmo maior que 0.
+~
+Escreva a nota no meio, com um <= de cada lado.
+~
+A linha certa é: return 0 <= nota <= 10

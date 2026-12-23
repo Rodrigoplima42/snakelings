@@ -1,0 +1,5 @@
+Quanto dá qualquer número multiplicado por zero?
+~
+Para somas, comece do 0. Para multiplicações, comece do número que não muda nada.
+~
+A linha certa é: resultado = 1

@@ -1,0 +1,5 @@
+O else está em uma coluna que não combina com nenhuma outra.
+~
+Alinhe o else com o if.
+~
+Tire os dois espaços do começo da linha: else:

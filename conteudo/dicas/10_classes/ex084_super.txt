@@ -1,0 +1,5 @@
+Quem cria dono e saldo é o __init__ de Conta, e ele não foi chamado.
+~
+Use super() e passe só o que o __init__ de Conta pede.
+~
+Troque o TODO por: super().__init__(dono)

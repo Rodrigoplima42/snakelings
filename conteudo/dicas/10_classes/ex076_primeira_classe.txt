@@ -1,0 +1,5 @@
+O Python passou três valores: o objeto, o título e as páginas.
+~
+Falta um lugar para o próprio objeto na lista de parâmetros.
+~
+A linha certa é: def __init__(self, titulo, paginas):

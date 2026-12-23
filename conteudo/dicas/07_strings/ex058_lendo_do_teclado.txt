@@ -1,0 +1,5 @@
+A pessoa digitou 20, mas o que chega é o texto "20".
+~
+Converta o que foi digitado para número, como você já fez com um preço.
+~
+A linha certa é: idade = int(input())

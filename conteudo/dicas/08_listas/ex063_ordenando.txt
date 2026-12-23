@@ -1,0 +1,5 @@
+sort não devolve a lista ordenada, e ainda muda a original.
+~
+Use a outra opção do comentário.
+~
+A linha certa é: em_ordem = sorted(chegada)

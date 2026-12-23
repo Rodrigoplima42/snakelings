@@ -1,0 +1,5 @@
+Na primeira volta, nome já vale "Ana".
+~
+Não é preciso buscar nada na lista: imprima a variável do laço.
+~
+A linha certa é: print(nome)

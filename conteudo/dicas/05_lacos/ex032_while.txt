@@ -1,0 +1,5 @@
+O valor de contagem nunca muda, então ela é sempre maior que 0.
+~
+A cada volta, tire 1 de contagem.
+~
+Troque o TODO por: contagem -= 1

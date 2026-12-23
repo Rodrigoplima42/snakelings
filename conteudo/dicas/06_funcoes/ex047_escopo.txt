@@ -1,0 +1,5 @@
+Dentro da função, pontos é outra variável, que ainda não tem valor.
+~
+Faça a função receber pontos e devolver o novo valor. Depois, guarde o resultado da chamada.
+~
+Use def marcar(pontos): com return pontos + 5 e, embaixo, pontos = marcar(pontos)

@@ -1,0 +1,5 @@
+precos * 2 repete a lista inteira. A conta deve ser feita com um preço por vez.
+~
+Falta o for dentro dos colchetes.
+~
+A linha certa é: dobrados = [preco * 2 for preco in precos]

@@ -1,0 +1,5 @@
+O sum já percorreu todos os valores. Quando chegou a vez do max, não havia mais nenhum.
+~
+Troque o gerador por uma lista.
+~
+Use colchetes: com_taxa = [preco + 5 for preco in precos]

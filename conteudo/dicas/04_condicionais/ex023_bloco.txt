@@ -1,0 +1,5 @@
+O if está vazio: a linha de baixo dele está encostada na margem.
+~
+Recue só o print de Aprovado. O de Fim aparece sempre.
+~
+Coloque 4 espaços antes de print("Aprovado")

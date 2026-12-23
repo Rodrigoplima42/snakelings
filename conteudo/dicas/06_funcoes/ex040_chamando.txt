@@ -1,0 +1,5 @@
+O que foi obtido é uma função, e não o resultado dela.
+~
+Falta chamar a função na linha de sorte.
+~
+A linha certa é: sorte = numero_da_sorte()

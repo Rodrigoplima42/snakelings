@@ -1,0 +1,5 @@
+A função recebeu 10 como preço e 200 como porcentagem.
+~
+Diga o nome de cada valor na chamada.
+~
+A linha certa é: final = aplicar_desconto(preco=200, porcentagem=10)

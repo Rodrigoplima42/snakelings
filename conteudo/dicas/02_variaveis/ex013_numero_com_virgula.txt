@@ -1,0 +1,5 @@
+Veja o que foi obtido: são dois números, e não um.
+~
+Troque a vírgula por um ponto.
+~
+A linha certa é: altura = 1.75

@@ -1,0 +1,5 @@
+Conjuntos não se somam com + . Procure na lista a operação certa.
+~
+O que há em comum é o que está nos dois.
+~
+A linha certa é: em_comum = ana & bia

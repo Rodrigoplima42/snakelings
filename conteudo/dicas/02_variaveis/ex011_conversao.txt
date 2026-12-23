@@ -1,0 +1,5 @@
+O preço chegou como texto, e multiplicar um texto o repete.
+~
+Converta o preço para número antes de multiplicar.
+~
+A linha certa é: total = int(preco) * 2

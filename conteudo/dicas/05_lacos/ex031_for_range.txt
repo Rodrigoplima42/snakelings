@@ -1,0 +1,5 @@
+Qual número faltou?
+~
+O fim do range não entra na contagem. Para chegar ao 5, pare no próximo.
+~
+A linha certa é: for numero in range(1, 6):

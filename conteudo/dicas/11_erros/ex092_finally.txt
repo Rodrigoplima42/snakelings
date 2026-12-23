@@ -1,0 +1,7 @@
+A linha que apaga o fogo nunca roda: a função sempre termina antes, em um return.
+~
+Coloque essa linha em um bloco que roda sempre.
+~
+Troque a última linha da função por:
+finally:
+    passos.append("apaga o fogo")

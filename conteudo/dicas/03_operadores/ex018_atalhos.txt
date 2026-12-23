@@ -1,0 +1,5 @@
+O ++ não existe em Python. Procure no comentário o jeito de somar.
+~
+Use += com a quantidade a somar.
+~
+A linha certa é: visitas += 1

@@ -1,0 +1,5 @@
+x += 1 precisa ler o valor antigo, e ele ainda não existe.
+~
+Leia o valor antigo com get, dizendo 0 para quando não houver.
+~
+A linha certa é: vezes[palavra] = vezes.get(palavra, 0) + 1

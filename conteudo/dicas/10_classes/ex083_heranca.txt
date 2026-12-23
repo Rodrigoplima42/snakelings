@@ -1,0 +1,5 @@
+O Cachorro ainda não tem relação nenhuma com o Animal.
+~
+Coloque Animal entre parênteses depois do nome da classe.
+~
+A linha certa é: class Cachorro(Animal):

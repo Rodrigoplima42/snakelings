@@ -1,0 +1,5 @@
+Conte os parênteses da linha do print: quantos abrem e quantos fecham?
+~
+Falta um ) no fim da linha.
+~
+A linha certa é: print("Olá, mundo!")

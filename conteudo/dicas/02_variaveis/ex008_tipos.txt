@@ -1,0 +1,5 @@
+A idade deveria ser um número. O que faz dela um texto?
+~
+Tire as aspas.
+~
+A linha certa é: idade = 20

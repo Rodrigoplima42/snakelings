@@ -1,0 +1,5 @@
+A função compara uma opção do Enum com um texto, e os dois nunca são iguais.
+~
+Compare com a opção, e não com o valor dela.
+~
+A linha certa é: return status == Status.PAGO

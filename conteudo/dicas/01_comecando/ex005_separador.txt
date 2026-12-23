@@ -1,0 +1,5 @@
+Compare o que saiu com o esperado: o que deveria haver entre os números?
+~
+Acrescente um sep no fim da lista do print, como no exemplo.
+~
+A linha certa é: print(25, 12, 2026, sep="/")

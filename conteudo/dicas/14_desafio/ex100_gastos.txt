@@ -1,0 +1,10 @@
+Resolva um TODO por vez e salve. A linha marcada com ✗ mostra qual deles falta.
+~
+TODO 1: if gasto.valor <= 0: e, dentro, raise ValueError("valor inválido")
+~
+TODO 2: return sum(gasto.valor for gasto in self.gastos)
+TODO 3: return self.limite - self.total
+~
+TODO 4: em um for gasto in self.gastos: use somas[gasto.categoria] = somas.get(gasto.categoria, 0) + gasto.valor
+~
+TODO 5: return sorted(g.descricao for g in self.gastos if g.valor > valor)

@@ -1,0 +1,5 @@
+O método procura uma variável chamada largura, e ela não existe ali.
+~
+A largura e a altura estão guardadas no objeto.
+~
+A linha certa é: return self.largura * self.altura

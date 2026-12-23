@@ -1,0 +1,5 @@
+As duas linhas fazem parte da mesma sequência. Elas começam na mesma coluna?
+~
+Apague os espaços do começo da segunda linha.
+~
+A segunda linha certa é: print("dois"), encostada na margem.

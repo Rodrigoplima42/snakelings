@@ -1,0 +1,5 @@
+Só dá para lançar algo que seja uma exceção, e esta classe é uma classe comum.
+~
+Faça a classe herdar de Exception.
+~
+A linha certa é: class SaldoInsuficiente(Exception):

@@ -1,0 +1,5 @@
+Só a copia foi mudada, mas o original mudou junto: são a mesma lista.
+~
+Peça uma cópia na hora de criar a segunda variável.
+~
+A linha certa é: copia = original.copy()

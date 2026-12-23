@@ -1,0 +1,5 @@
+A função aceita um valor só, e a chamada passou três.
+~
+Coloque o símbolo do comentário antes do parâmetro.
+~
+A linha certa é: def somar(*numeros):

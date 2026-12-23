@@ -1,0 +1,5 @@
+Não dá para trocar uma letra no lugar. Crie um texto novo e guarde-o na mesma variável.
+~
+Use replace para trocar "g" por "p".
+~
+A linha certa é: palavra = palavra.replace("g", "p")

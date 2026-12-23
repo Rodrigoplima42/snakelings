@@ -1,0 +1,5 @@
+A nota 10 também é maior ou igual a 5, e essa é a primeira pergunta.
+~
+Comece pela condição mais exigente e vá descendo.
+~
+A ordem certa é: nota >= 9, depois nota >= 7, depois nota >= 5.

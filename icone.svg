@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="snakelings">
+  <title>snakelings</title>
+  <circle cx="120" cy="120" r="112" fill="#FFCB3D"/>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#DE9F14" stroke-width="6"/>
+  <!-- casca de baixo, atrás do terminal -->
+  <path d="M46 146 L46 122 L58 132 L70 116 L83 130 L97 114 L111 130 L125 114 L139 130 L153 115 L167 131 L181 117 L194 130 L194 146 Z" fill="#E9DFCF" stroke="#CDBFA8" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- cabeça -->
+  <path d="M120 48 C158 48 178 68 178 94 C178 120 156 134 150 170 H90 C84 134 62 120 62 94 C62 68 82 48 120 48 Z" fill="#4DB66A"/>
+  <path d="M120 106 C140 106 152 112 150 124 C146 136 143 150 142 170 H98 C97 150 94 136 90 124 C88 112 100 106 120 106 Z" fill="#CFEFB4"/>
+  <g fill="#36934F"><ellipse cx="72" cy="94" rx="5" ry="9"/><ellipse cx="168" cy="94" rx="5" ry="9"/></g>
+  <path d="M112 92 h.1 M128 92 h.1" stroke="#26703A" stroke-width="5" stroke-linecap="round"/>
+  <!-- boca e língua -->
+  <path d="M120 112 V126 M120 126 L113 134 M120 126 L127 134" fill="none" stroke="#E5484D" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98 104 Q109 114 120 109 Q131 114 142 104" fill="none" stroke="#26703A" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- chapéu de casca -->
+  <path d="M74 66 C76 36 96 17 120 17 C144 17 164 36 166 66 L153 55 L142 69 L131 56 L120 70 L109 56 L98 69 L87 55 Z" fill="#FFF9EE" stroke="#D8CAB2" stroke-width="2.500" stroke-linejoin="round"/>
+  <g fill="#F0E2C8"><circle cx="106" cy="36" r="5"/><circle cx="135" cy="42" r="6.500"/><circle cx="121" cy="27" r="3"/></g>
+  <ellipse cx="88" cy="88" rx="9" ry="11" fill="#2B1B12"/><circle cx="91" cy="84" r="3.4" fill="#FFFFFF"/>
+  <ellipse cx="152" cy="88" rx="9" ry="11" fill="#2B1B12"/><circle cx="155" cy="84" r="3.4" fill="#FFFFFF"/>
+  <ellipse cx="78" cy="107" rx="8" ry="5" fill="#FFA48F" opacity="0.95"/>
+  <ellipse cx="162" cy="107" rx="8" ry="5" fill="#FFA48F" opacity="0.95"/>
+  <!-- rabo -->
+  <path d="M176 146 C176 124 190 122 196 108 C200 98 194 88 184 92" fill="none" stroke="#36934F" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M176 146 C176 124 190 122 196 108 C200 98 194 88 184 92" fill="none" stroke="#4DB66A" stroke-width="10.500" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- terminal -->
+  <rect x="36" y="138" width="168" height="80" rx="12" fill="#1C2733" stroke="#46586B" stroke-width="3"/>
+  <circle cx="52" cy="151" r="3.6" fill="#FF6B5E"/><circle cx="64" cy="151" r="3.6" fill="#FFC043"/><circle cx="76" cy="151" r="3.6" fill="#3DD68C"/>
+  <path d="M54 169 l10 10 M64 169 l-10 10" stroke="#FF6B5E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 174 H128" stroke="#5B6B7C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M52 197 l6 6 l10 -12" fill="none" stroke="#3DD68C" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 197 H160" stroke="#3DD68C" stroke-width="6" stroke-linecap="round"/>
+</svg>

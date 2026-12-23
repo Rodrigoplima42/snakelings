@@ -1,0 +1,5 @@
+Sem os parênteses, pedido.total é o próprio método, e não o resultado.
+~
+Não mexa na última linha. Marque o método com o que está no comentário.
+~
+Troque o TODO por: @property

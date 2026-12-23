@@ -1,0 +1,5 @@
+As chaves apareceram na tela como estão no código.
+~
+Falta uma letra antes das aspas.
+~
+A linha certa é: print(f"{nome} tem {figurinhas} figurinhas")

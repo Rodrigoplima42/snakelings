@@ -1,0 +1,5 @@
+Só com a vírgula, o for percorre as duas listas uma depois da outra, e não juntas.
+~
+Envolva as duas listas com zip.
+~
+A linha certa é: for nome, nota in zip(nomes, notas):

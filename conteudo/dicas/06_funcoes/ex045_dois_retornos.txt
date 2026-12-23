@@ -1,0 +1,5 @@
+O que foi obtido é um par com os dois valores.
+~
+Chame a função uma vez só e receba os dois valores na mesma linha.
+~
+Troque as duas linhas por: menor, maior = extremos([4, 9, 1])

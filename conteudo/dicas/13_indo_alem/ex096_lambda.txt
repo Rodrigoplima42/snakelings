@@ -1,0 +1,5 @@
+Sem key, a ordem é pelo primeiro valor de cada tupla, que é o nome.
+~
+Passe em key um lambda que recebe o aluno e devolve a nota, na posição 1.
+~
+A linha certa é: por_nota = sorted(alunos, key=lambda aluno: aluno[1])

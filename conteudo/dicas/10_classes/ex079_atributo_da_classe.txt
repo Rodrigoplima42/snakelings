@@ -1,0 +1,5 @@
+O caderno da Ana apareceu na mochila da Bia: as duas dividem a mesma lista.
+~
+Cada mochila precisa criar a própria lista.
+~
+Apague itens = [] do começo da classe e coloque self.itens = [] dentro do __init__.

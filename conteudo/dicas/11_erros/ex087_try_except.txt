@@ -1,0 +1,9 @@
+int("trinta") lança um ValueError, e ninguém o segura.
+~
+Coloque o return dentro de um try e devolva None no except ValueError.
+~
+O corpo da função fica assim:
+    try:
+        return int(texto)
+    except ValueError:
+        return None

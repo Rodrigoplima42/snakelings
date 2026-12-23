@@ -1,0 +1,5 @@
+Sem o @dataclass, a classe não tem um __init__ que receba x e y.
+~
+O import já está pronto. Falta a linha com @ acima da classe.
+~
+Troque o TODO por: @dataclass

@@ -1,0 +1,5 @@
+O except usa uma variável chamada erro, mas ninguém a criou.
+~
+Dê um nome à exceção na linha do except.
+~
+A linha certa é: except ValueError as erro:

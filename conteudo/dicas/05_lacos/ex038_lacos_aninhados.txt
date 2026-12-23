@@ -1,0 +1,5 @@
+Todas as linhas saem com 4 asteriscos. Quantos a linha 1 deveria ter? E a 2?
+~
+O número de asteriscos é o número da linha.
+~
+No laço de dentro, troque range(4) por range(linha)

@@ -1,0 +1,5 @@
+O && é de outras linguagens. Procure a palavra certa na lista.
+~
+As duas condições precisam ser verdadeiras: é um "e".
+~
+A linha certa é: pode_entrar = altura >= 1.40 and tem_ingresso

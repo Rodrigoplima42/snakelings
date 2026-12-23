@@ -1,0 +1,5 @@
+Uma das linhas é uma frase em português, e não código Python.
+~
+Coloque # no começo dessa linha.
+~
+A linha certa é: # Esta linha explica o que o programa faz.

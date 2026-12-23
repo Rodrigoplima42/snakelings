@@ -1,0 +1,5 @@
+Não há borracha no dicionário.
+~
+Use o método que aceita um valor para quando a chave não existe.
+~
+A linha certa é: teste.igual(estoque.get("borracha", 0), 0)

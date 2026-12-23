@@ -1,0 +1,5 @@
+Não dá para trocar só um valor da tupla.
+~
+Crie uma tupla nova, com o primeiro valor somado e o segundo igual, e guarde-a em ponto.
+~
+A linha certa é: ponto = (ponto[0] + 1, ponto[1])

@@ -1,0 +1,7 @@
+O arquivo foi lido antes de ser fechado, e ainda estava vazio.
+~
+Grave dentro de um with, como no exemplo.
+~
+Troque as duas primeiras linhas por:
+with open("recado.txt", "w") as arquivo:
+    arquivo.write("volto logo")

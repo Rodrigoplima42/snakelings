@@ -1,0 +1,5 @@
+A função area pede dois valores e só recebeu um.
+~
+A área esperada é 20 e a largura é 4. Qual é a altura?
+~
+A linha certa é: sala = area(4, 5)

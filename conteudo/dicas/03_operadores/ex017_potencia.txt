@@ -1,0 +1,5 @@
+5 ao quadrado é 25, mas o ^ não é o símbolo da potência em Python.
+~
+Troque ^ por dois asteriscos.
+~
+A linha certa é: area = lado ** 2

@@ -1,0 +1,5 @@
+O Python não junta else e if na mesma linha com duas palavras.
+~
+Troque else if pela palavra única do comentário.
+~
+A linha certa é: elif numero < 0:

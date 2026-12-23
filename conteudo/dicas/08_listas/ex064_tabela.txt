@@ -1,0 +1,5 @@
+O 5 apareceu nas duas linhas, porque as duas são a mesma lista.
+~
+Comece com uma lista vazia e, em um for, acrescente uma linha nova a cada volta.
+~
+Use tabela = [] e, embaixo, for _ in range(2): com tabela.append([0, 0, 0]) dentro.

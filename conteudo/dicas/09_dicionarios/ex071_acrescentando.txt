@@ -1,0 +1,5 @@
+append é das listas.
+~
+Coloque a chave entre colchetes e o valor depois do =
+~
+A linha certa é: capitais["Ceará"] = "Fortaleza"

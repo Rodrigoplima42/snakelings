@@ -1,0 +1,5 @@
+pessoa deveria ser um dicionário, mas é um texto.
+~
+O caminho está invertido: o que chega é um texto JSON.
+~
+A linha certa é: pessoa = json.loads(texto)

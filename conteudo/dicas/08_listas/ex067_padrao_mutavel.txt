@@ -1,0 +1,5 @@
+O pão da primeira chamada ainda estava na lista na segunda.
+~
+Troque o padrão por None e, no começo da função, crie uma lista vazia se ela for None.
+~
+Use def anotar(item, lista=None): e, dentro, if lista is None: com lista = []

@@ -1,0 +1,5 @@
+O \n virou uma quebra de linha, e o \t, um espaço grande.
+~
+Desligue os códigos especiais com uma letra antes das aspas.
+~
+A linha certa é: print(r"C:\novo\teste")

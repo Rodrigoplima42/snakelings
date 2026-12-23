@@ -1,0 +1,5 @@
+A pergunta aqui é se os textos são iguais, e não se são o mesmo objeto.
+~
+Troque is por ==
+~
+A linha certa é: acertou = resposta == "azul"

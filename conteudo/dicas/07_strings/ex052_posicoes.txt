@@ -1,0 +1,5 @@
+A palavra tem 6 letras, nas posições de 0 a 5.
+~
+Há um jeito de pedir a última sem contar quantas são.
+~
+A linha certa é: ultima = palavra[-1]

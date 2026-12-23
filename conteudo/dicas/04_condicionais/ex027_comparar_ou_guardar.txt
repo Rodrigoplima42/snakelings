@@ -1,0 +1,5 @@
+O if precisa de uma pergunta, e um = sozinho não pergunta nada.
+~
+Use o símbolo que compara.
+~
+A linha certa é: if semaforo == "verde":

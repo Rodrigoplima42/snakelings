@@ -1,0 +1,5 @@
+O except está esperando uma exceção, mas veio outra. Qual é a da mensagem?
+~
+precos é um dicionário, e não uma lista.
+~
+A linha certa é: except KeyError:
