@@ -1,0 +1,18 @@
+Onde o Python procura um nome
+
+Ao encontrar um nome, o Python procura em ordem: primeiro na função atual,
+depois no arquivo e, por último, entre os nomes que já vêm prontos, como len
+e print. Ele fica com o primeiro que achar.
+
+Criar uma variável com um nome pronto não apaga a função, só a encobre,
+porque o seu nome é achado antes:
+
+    max = 10
+    max(3, 8)   # TypeError: 'int' object is not callable
+
+A mensagem diz que um int não pode ser chamado. Sempre que aparecer "is not
+callable" em uma função conhecida, procure uma variável com o mesmo nome.
+
+Os que mais se encobrem sem querer são list, str, sum, max, min, input, id e
+type. Um nome mais específico resolve, e ainda explica melhor o que a
+variável guarda.

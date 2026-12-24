@@ -1,0 +1,15 @@
+Texto e código
+
+Para o Python, uma palavra solta é o nome de alguma coisa: uma variável, uma
+função. As aspas dizem "isto não é um nome, é um texto, guarde como está".
+Esse tipo de valor se chama string.
+
+As aspas marcam onde o texto começa e onde termina, e não fazem parte dele.
+Por isso existem dois tipos: se o texto tem um deles dentro, use o outro em
+volta.
+
+    print("Ela disse 'oi'")   # Ela disse 'oi'
+
+Onde se erra: sem aspas, uma palavra só dá NameError, porque o Python
+procura uma variável com esse nome e não acha. Duas palavras seguidas nem
+chegam a isso: dão erro de sintaxe.

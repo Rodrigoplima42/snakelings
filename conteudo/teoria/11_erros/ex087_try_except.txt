@@ -1,0 +1,24 @@
+O caminho de uma exceção
+
+Quando algo falha, a execução normal para. A exceção sobe da função atual
+para quem a chamou, e assim por diante, até achar um except que a aceite. Se
+não achar nenhum, o programa cai e mostra o caminho todo, o traceback.
+
+    try:
+        print("antes")
+        metade = 10 / 0
+        print("depois")
+    except ZeroDivisionError:
+        print("não deu")
+
+    # antes
+    # não deu
+
+O "depois" nunca aparece: o resto do try é abandonado no ponto da falha.
+
+Em Python, é comum tentar e tratar a falha, em vez de conferir tudo antes.
+Para saber se algo é um número, a conferência mais segura é tentar
+converter.
+
+Onde se erra: colocar código demais no try. Deixe só a linha que pode
+falhar, para não esconder outro problema.

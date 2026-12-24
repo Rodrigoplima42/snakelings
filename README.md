@@ -8,8 +8,8 @@ do javalings, do cpplings, do sharplings e do gopherlings.
 
 > [!IMPORTANT]
 > - **Tudo aqui foi gerado por IA:** o código, os exercícios, as soluções, as
->   dicas, a logo e este texto, com o Claude Code, da Anthropic. Pode haver
->   erros.
+>   dicas, a teoria, a logo e este texto, com o Claude Code, da Anthropic. Pode
+>   haver erros.
 > - **Só funciona em Linux.**
 > - **Inspirado no [rustlings](https://github.com/rust-lang/rustlings)**, os
 >   exercícios de Rust que deram origem à ideia. Este projeto não é oficial nem
@@ -36,6 +36,7 @@ progresso ficam só no seu computador: o git ignora os dois.
 | Tecla | O que faz |
 |-------|-----------|
 | `d` | **Dica.** Explica em português o erro atual e mostra uma dica. Aperte de novo para a próxima, cada vez mais direta |
+| `e` | **Teoria.** Explica o que está por trás do exercício, com outro exemplo e os enganos mais comuns. Aperte de novo para voltar |
 | `n` | Vai para o próximo, depois que o exercício passa |
 | `p` | Pula o exercício e deixa para depois |
 | `l` | Mostra o progresso e permite ir para qualquer exercício |
@@ -43,8 +44,8 @@ progresso ficam só no seu computador: o git ignora os dois.
 | `t` | Reseta tudo: devolve todos os exercícios ao original e zera o progresso (pede para digitar `sim`) |
 | `s` | Sai. O progresso fica salvo |
 
-Também há comandos avulsos, como `./snakelings rodar 12` e
-`./snakelings dica 12`. Veja todos com `./snakelings ajuda`.
+Também há comandos avulsos, como `./snakelings rodar 12`, `./snakelings dica 12`
+e `./snakelings teoria 12`. Veja todos com `./snakelings ajuda`.
 
 Abra no editor a pasta `snakelings`, e não um arquivo solto: é assim que ele
 encontra o `teste.py`. Para rodar um exercício sem o snakelings, diga ao Python
@@ -85,9 +86,12 @@ erro.
   `exercicios/`, e só o que ainda não existe lá é copiado.
 - `conteudo/solucoes`: uma solução para cada exercício.
 - `conteudo/dicas`: as dicas, da mais leve à mais direta, separadas por `~`.
+- `conteudo/teoria`: a teoria de cada exercício. A primeira linha é o título, e as
+  linhas recuadas com 4 espaços são código.
 - `teste.py`: a verificação que os exercícios usam.
 - `src/vigia.py`: roda o exercício e anota a exceção que o derrubou.
 - `src/explicador.py`: a explicação de cada erro.
+- `src/realce.py`: as cores dos exemplos de código da teoria.
 - `logo.svg` e `icone.svg`: a logo, com e sem o nome.
 
 A ordem é a do nome dos arquivos. No cabeçalho de um exercício, o bloco
@@ -96,7 +100,8 @@ A ordem é a do nome dos arquivos. No cabeçalho de um exercício, o bloco
 
 Depois de mudar algo, rode `./snakelings validar`, ou
 `./snakelings validar 12 13` para conferir só alguns: ele confere se todo
-original falha, se toda solução passa e se todo erro tem explicação.
+original falha, se toda solução passa, se todo erro tem explicação e se nenhuma
+teoria está faltando.
 
 ## Licença
 

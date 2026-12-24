@@ -1,0 +1,20 @@
+Contar com um dicionário
+
+Contar é um acumulador para cada chave. O problema é a primeira vez: um +=
+lê o valor antes de somar, e a chave que ainda não existe dá KeyError.
+
+A solução é ler de um jeito que aceite a falta e considere o valor neutro,
+que na soma é o zero. O mesmo raciocínio serve para agrupar, com uma lista
+vazia como ponto de partida.
+
+Isso é tão comum que o Python traz pronto, no módulo collections:
+
+    from collections import Counter
+
+    letras = Counter("banana")
+    letras["a"]   # 3
+    letras["z"]   # 0
+
+Vale a pena saber fazer à mão mesmo assim. O padrão "olhe o que há, junte o
+novo e guarde de volta" aparece em qualquer relatório: vendas por mês,
+gastos por pessoa, votos por candidato.

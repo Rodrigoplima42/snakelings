@@ -1,0 +1,20 @@
+Criar e trocar são a mesma coisa
+
+Atribuir a uma chave que não existe a cria. Atribuir a uma que já existe
+troca o valor. A escrita é igual, e não há como ter a mesma chave duas
+vezes.
+
+    placar = {"azul": 1}
+    placar["verde"] = 0
+    placar["azul"] = 2
+    placar   # {'azul': 2, 'verde': 0}
+
+Não há append porque "no fim" não faz sentido aqui: cada valor é achado pela
+chave. Ainda assim, ao percorrer, os itens saem na ordem em que foram
+criados.
+
+Para juntar outro dicionário inteiro, existe update. Para tirar uma chave e
+ficar com o valor, pop.
+
+Onde se erra: como um valor antigo é trocado sem aviso, um erro de digitação
+na chave cria uma nova em vez de atualizar a que você queria.

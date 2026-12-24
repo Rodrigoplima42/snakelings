@@ -1,0 +1,16 @@
+A função e o resultado dela
+
+O nome da função se refere à função em si, como o nome de uma receita. Os
+parênteses mandam executar, e aí a expressão toda é trocada pelo valor
+devolvido, que é o bolo.
+
+    len         # <built-in function len>
+    len("oi")   # 2
+
+Sem os parênteses não há erro, porque uma função é um valor como outro
+qualquer, e pode ser guardada em uma variável. Mais adiante, isso será útil.
+
+Onde se erra: justamente por não dar erro, o engano aparece longe dali, em
+uma conta ou uma comparação. A pista é ver na tela algo como <function
+numero at 0x7f...>. Quando isso aparecer onde deveria haver um valor,
+faltaram os parênteses.

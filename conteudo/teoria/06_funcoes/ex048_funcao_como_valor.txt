@@ -1,0 +1,20 @@
+Passar uma função adiante
+
+Como uma função é um valor, ela pode ser entregue a outra, que decide quando
+e com o que chamá-la. Quem recebe usa o nome do parâmetro com parênteses, e
+o que roda é a função recebida.
+
+Várias funções do Python aceitam outra. O max, por exemplo, pode comparar os
+itens por qualquer critério que você entregue:
+
+    max(["uva", "banana", "kiwi"], key=len)   # 'banana'
+
+Repare em len sem parênteses: é o max que vai chamá-la, uma vez para cada
+palavra.
+
+Isso separa o "percorrer" do "o que fazer com cada item". O mesmo laço serve
+para mil operações diferentes.
+
+Onde se erra: com parênteses, a função roda ali mesmo, antes da hora, e o
+que se passa adiante é o resultado dela. Se ela precisava de um valor, já dá
+TypeError.

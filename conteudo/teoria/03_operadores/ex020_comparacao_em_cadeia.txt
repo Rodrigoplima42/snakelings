@@ -1,0 +1,19 @@
+Comparações encadeadas
+
+Quando você emenda comparações, o Python as separa e junta com and. Assim, a
+< b < c é o mesmo que a < b and b < c. Cada ponta pode incluir o limite ou
+não:
+
+    hora = 14
+    9 <= hora < 18       # True
+    not 9 <= hora < 18   # False
+
+Isso é raro entre as linguagens. Em C, por exemplo, a mesma linha compila e
+dá um resultado sem sentido.
+
+Onde se erra: escolher or em vez de and. "Maior que 9 ou menor que 18" é
+verdade para qualquer número, porque todo número cumpre pelo menos uma das
+partes. Para estar entre dois limites, é preciso cumprir as duas ao mesmo
+tempo.
+
+Um bom teste é experimentar um valor de fora de cada lado.

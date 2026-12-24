@@ -1,0 +1,18 @@
+Ler, calcular e guardar
+
+Um atalho como += faz três coisas: lê o valor atual, faz a conta e guarda o
+resultado no mesmo nome. Como ele começa lendo, a variável precisa existir
+antes.
+
+O atalho vale para qualquer tipo que aceite o operador, inclusive textos:
+
+    frase = "bom"
+    frase += " dia"
+    frase   # 'bom dia'
+
+O ++ de linguagens como C e Java não existe aqui. Os criadores do Python
+preferiram um jeito só de escrever isso.
+
+Onde se erra: ++x, com os sinais antes, é aceito e não faz nada. O Python lê
+como "mais, mais x", dois sinais de positivo, e o valor fica igual. E x =+
+1, com os sinais trocados, guarda 1 em x.

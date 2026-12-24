@@ -1,0 +1,16 @@
+Para que servem os comentários
+
+Um programa é lido muito mais vezes do que é escrito, inclusive por você,
+meses depois. O comentário é o recado para essa pessoa. Um bom comentário
+conta o porquê, e não o que o código já diz:
+
+    prazo = 30
+    prazo = prazo + 2   # o correio atrasa na semana do Natal
+
+Outro uso comum é desligar uma linha por um tempo, para testar o programa
+sem ela: basta colocar um # na frente.
+
+Onde se erra: um # dentro de aspas não começa comentário nenhum. Ele é só
+mais um caractere do texto.
+
+    print("Sala #3")   # Sala #3

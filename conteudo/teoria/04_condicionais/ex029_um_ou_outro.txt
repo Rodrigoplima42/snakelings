@@ -1,0 +1,19 @@
+O que o or devolve
+
+O or não devolve sempre True ou False: ele devolve o primeiro lado que vale
+como verdadeiro. E ele separa a expressão em duas, cada uma avaliada
+sozinha. O que está de um lado não passa para o outro.
+
+    "" or "sem nome"    # 'sem nome'
+    "Ana" or "sem nome" # 'Ana'
+
+Esse uso, para dar um valor reserva, é bem comum. Mas é também o motivo da
+armadilha: um texto não vazio no segundo lado faz a condição inteira ser
+sempre verdadeira.
+
+O in pergunta se um valor está dentro de um grupo. Ele funciona com listas,
+tuplas e também com pedaços de texto:
+
+    3 in [1, 2, 3]    # True
+    "as" in "casa"    # True
+    "x" not in "casa" # True

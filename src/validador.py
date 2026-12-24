@@ -1,4 +1,4 @@
-"""Para quem mexe no conteúdo: confere se todo original falha, toda solução passa e há dicas."""
+"""Para quem mexe no conteúdo: confere se todo original falha, toda solução passa e há dicas e teoria."""
 
 import os
 from concurrent.futures import ThreadPoolExecutor
@@ -35,6 +35,8 @@ def conferir(exercicio):
         problemas.append("a solução não passa: " + resumir(solucao))
     if len(exercicio.dicas) < MINIMO_DICAS:
         problemas.append(f"tem menos de {MINIMO_DICAS} dicas")
+    if not exercicio.teoria:
+        problemas.append("falta a teoria")
     return problemas
 
 

@@ -1,0 +1,20 @@
+O valor e a aparência dele
+
+O que vem depois dos dois pontos é uma receita de aparência. A variável
+continua com o mesmo número: só o texto montado muda. Por isso, deixe para
+formatar no fim, na hora de mostrar, e faça as contas com o valor original.
+
+    f"{0.256:.1%}"    # '25.6%'
+    f"{'oi':>6}"      # '    oi'
+    f"{'oi':<6}|"     # 'oi    |'
+    f"{1500000:,}"    # '1,500,000'
+
+O % multiplica por 100 e põe o sinal. O > e o < alinham à direita e à
+esquerda, em um espaço do tamanho pedido, e servem para montar colunas.
+
+As partes têm ordem: primeiro o preenchimento e a largura, depois a vírgula
+dos milhares, depois o ponto com as casas e, por fim, o tipo, como f para
+decimais.
+
+Onde se erra: esquecer o f do tipo. Em .2f são duas casas depois do ponto,
+mas em .2 são dois algarismos no total.

@@ -1,0 +1,21 @@
+Códigos especiais no texto
+
+Alguns caracteres não dá para digitar dentro das aspas, como a quebra de
+linha. A barra invertida resolve: ela e o caractere seguinte formam um
+código, que vale por um caractere só.
+
+    len("a\nb")    # 3
+    len(r"a\nb")   # 4
+
+No primeiro, \n é uma quebra de linha. No segundo, o r desliga os códigos, e
+ali estão mesmo uma barra e um n.
+
+Os mais usados são \n (nova linha), \t (tabulação), \" (aspas dentro de
+aspas) e \\ (uma barra).
+
+O r é útil em caminhos do Windows e em expressões regulares, que têm muitas
+barras.
+
+Onde se erra: a barra seguida de uma letra que não forma código, como em
+"\d". Por enquanto o Python só avisa e mantém a barra, mas isso ainda vai
+virar erro.

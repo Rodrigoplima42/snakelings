@@ -1,0 +1,20 @@
+Argumentos pelo nome
+
+Pela posição, o que importa é a ordem, e o Python não tem como saber que
+você a trocou: dois números são dois números. O resultado sai errado, sem
+erro nenhum.
+
+Dizendo o nome do parâmetro, a ligação fica explícita e quem lê entende sem
+procurar a definição:
+
+    int("101", base=2)               # 5
+    sorted([3, 1, 2], reverse=True)  # [3, 2, 1]
+
+Dá para misturar os dois jeitos, desde que os valores sem nome venham
+primeiro.
+
+Vale a pena usar nomes quando a função recebe vários valores do mesmo tipo,
+ou um True ou False solto, que não diz nada a quem lê.
+
+Onde se erra: o nome precisa ser igual ao da definição. Um diferente dá
+TypeError: unexpected keyword argument.

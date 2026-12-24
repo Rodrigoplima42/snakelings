@@ -17,12 +17,13 @@ Uso: ./snakelings [comando]
   (sem comando)       modo interativo: reavalia a cada vez que você salva o arquivo
   rodar [n]           avalia um exercício uma vez
   dica [n] [quantas]  mostra a primeira dica, ou as primeiras "quantas"
+  teoria [n]          explica a teoria por trás do exercício
   lista               mostra todos os exercícios e o que já foi feito
   recomecar <n>       devolve o exercício ao estado original
   validar [n...]      confere o conteúdo do curso, todo ou só estes (para quem edita os exercícios)
   ajuda               mostra este texto
 
-Sem o número, rodar e dica usam o primeiro exercício pendente."""
+Sem o número, rodar, dica e teoria usam o primeiro exercício pendente."""
 
 
 def main(argumentos):
@@ -41,10 +42,14 @@ def main(argumentos):
             inicial = curso.primeiro_pendente() or curso.exercicios[-1]
             with Terminal() as terminal:
                 Interativo(curso, terminal).rodar(inicial)
-        case "rodar" | "dica":
+        case "rodar" | "dica" | "teoria":
             exercicio = escolher(curso, resto[0]) if resto else curso.primeiro_pendente()
             if exercicio is None:
                 tela.fim()
+                return True
+            if comando == "teoria":
+                tela.cabecalho(curso, exercicio)
+                tela.teoria(exercicio)
                 return True
             resultado = avaliar(exercicio, exercicio.arquivo)
             if comando == "dica":

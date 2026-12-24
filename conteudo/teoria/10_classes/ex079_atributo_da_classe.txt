@@ -1,0 +1,22 @@
+Onde o atributo é procurado
+
+Ao ler um atributo, o Python olha primeiro no objeto e, se não achar, na
+classe. Ao atribuir, ele guarda sempre no objeto:
+
+    class Carro:
+        rodas = 4
+
+    a = Carro()
+    b = Carro()
+    a.rodas = 3
+    b.rodas   # 4
+
+A atribuição criou um atributo só do a, que encobre o da classe. O b
+continua lendo o de todos.
+
+Com uma lista na classe é outra história. Um append não atribui nada: ele
+altera a lista que existe, e ela é uma só.
+
+Atributos de classe são bons para o que é igual em todos e não muda, como
+uma taxa ou um limite. Tudo o que varia de um objeto para outro,
+principalmente listas e dicionários, deve nascer no __init__.

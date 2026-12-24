@@ -1,0 +1,17 @@
+Os operadores lógicos param cedo
+
+and e or avaliam da esquerda para a direita e param assim que a resposta
+está decidida. No and, se o primeiro lado é falso, o segundo nem é olhado.
+No or, se o primeiro é verdadeiro, também não.
+
+Isso serve de proteção. Dividir por zero dá erro, mas aqui a divisão nunca
+chega a acontecer:
+
+    pessoas = 0
+    pessoas > 0 and 100 / pessoas > 10   # False
+
+Sem parênteses, o not vem primeiro, depois o and, depois o or.
+
+Onde se erra: && e || vêm de outras linguagens e não existem em Python. Já &
+e | sozinhos existem, mas trabalham com os bits dos números. E a ordem deles
+é outra, o que muda a conta sem avisar.

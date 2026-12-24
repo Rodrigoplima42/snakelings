@@ -1,0 +1,16 @@
+O recuo é parte da linguagem
+
+Muitas linguagens usam chaves { } para dizer o que está dentro do quê. O
+Python usa o espaço do começo da linha, chamado de recuo ou indentação. O
+que está no mesmo recuo faz parte do mesmo grupo.
+
+    if 3 > 2:
+        print("dentro do if")
+    print("fora do if")
+
+Um recuo só pode aumentar depois de uma linha que termina com dois pontos,
+como a do if. Em qualquer outro lugar, o Python não sabe a que aquela linha
+pertenceria e dá IndentationError.
+
+Onde se erra: misturar tabs e espaços. Na tela parecem iguais, mas para o
+Python são diferentes. Use sempre 4 espaços.

@@ -1,0 +1,20 @@
+Quando o padrão é criado
+
+A linha do def roda uma vez, quando a função é criada, e é nesse momento que
+os valores padrão são calculados e guardados junto com ela. As chamadas só
+usam o que está guardado.
+
+    def contar(nome, vistos={}):
+        vistos[nome] = True
+        return len(vistos)
+
+    contar("Ana")   # 1
+    contar("Rui")   # 2
+
+O dicionário da primeira chamada ainda estava lá na segunda. Com números,
+textos e None isso não importa, porque eles não podem ser alterados. Com
+listas, dicionários e conjuntos, sim.
+
+O None serve de sinal para "ninguém passou nada". Teste com is None, e não
+com not: uma lista vazia também vale como falsa, e quem passou uma quer que
+ela seja usada.

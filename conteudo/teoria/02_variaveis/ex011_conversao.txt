@@ -1,0 +1,18 @@
+Converter é criar outro valor
+
+int, float e str são funções que recebem um valor e devolvem outro, do tipo
+pedido. O original não muda. Se você quer usar o convertido, precisa
+guardá-lo ou usá-lo ali mesmo.
+
+    int("12") + 1   # 13
+    int(3.9)        # 3
+    "=" * 5         # '====='
+
+O int joga fora a parte decimal de um número, sem arredondar. Para
+arredondar, existe round.
+
+Nem todo texto pode virar número. int("doze") dá ValueError, e int("3.9")
+também, porque ele só aceita texto de número inteiro. Para esse, use float.
+
+Onde se erra: esquecer a conversão nem sempre dá erro. Um texto vezes um
+número é válido e repete o texto, então a conta sai errada em silêncio.

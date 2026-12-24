@@ -1,0 +1,18 @@
+Por que contar a partir do zero
+
+A posição diz a distância até o começo. A primeira letra está a zero passos
+do início, a segunda, a um. Quase todas as linguagens contam assim.
+
+    nome = "Marina"
+    nome[2]               # 'r'
+    nome[-2]              # 'n'
+    nome[len(nome) - 1]   # 'a'
+
+Em um texto de 6 letras, as posições vão de 0 a 5. A posição 6, igual ao
+tamanho, já está fora e dá IndexError.
+
+As negativas são um atalho do Python: ele soma o tamanho por você. Assim,
+não é preciso saber quantas letras há para chegar ao fim.
+
+Onde se erra: usar o tamanho como posição, ou esperar que -0 seja a última.
+Menos zero é zero, ou seja, a primeira.

@@ -1,0 +1,21 @@
+Quando usar o while
+
+O while testa a condição, roda o bloco, volta e testa de novo. Se ela já
+começa falsa, o bloco não roda nenhuma vez.
+
+Use for quando você sabe o que vai percorrer, e while quando só sabe a hora
+de parar. Quantos meses um dinheiro leva para dobrar, rendendo 10% ao mês?
+
+    valor = 100
+    meses = 0
+    while valor < 200:
+        valor *= 1.1
+        meses += 1
+    meses   # 8
+
+Alguma coisa dentro do bloco precisa levar a condição a ficar falsa. Se nada
+muda, é um laço infinito, e o programa trava ali. No terminal, Ctrl+C o
+interrompe.
+
+Onde se erra: colocar essa mudança fora do bloco, por causa do recuo, ou
+fazê-la na direção errada.

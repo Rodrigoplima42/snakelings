@@ -1,0 +1,17 @@
+Para que serve o resto
+
+A // diz quantas vezes um número cabe no outro, e o % diz o que sobrou. Os
+dois se completam: 135 minutos são 2 horas e 15 minutos.
+
+    135 // 60       # 2
+    135 % 60        # 15
+    1234 % 10       # 4
+    (22 + 5) % 24   # 3
+
+O resto de uma divisão por n vai sempre de 0 a n - 1, e é isso que o torna
+útil. Resto 0 quer dizer "divide certinho", ou seja, é múltiplo. O resto por
+10 é o último algarismo. E o resto faz uma contagem dar a volta, como as
+horas do relógio: 5 horas depois das 22 são 3.
+
+Onde se erra: confundir com porcentagem. O sinal é o mesmo, mas aqui não tem
+nenhuma relação.

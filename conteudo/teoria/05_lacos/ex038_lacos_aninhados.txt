@@ -1,0 +1,22 @@
+Voltas dentro de voltas
+
+O laço de dentro começa e termina por completo a cada volta do de fora. Se o
+de fora dá 3 voltas e o de dentro dá 4, o que está no meio roda 12 vezes.
+
+O de dentro pode usar a variável do de fora, e aí a quantidade de voltas
+muda de uma linha para a outra. Aqui, cada número só faz par com os maiores
+que ele:
+
+    for a in range(1, 4):
+        for b in range(a + 1, 4):
+            print(a, b)
+
+    # 1 2
+    # 1 3
+    # 2 3
+
+Para entender um laço aninhado, simule no papel: fixe o valor de fora e
+percorra todos os de dentro antes de mudar.
+
+Onde se erra: usar a mesma variável nos dois laços, ou o recuo do que vem
+depois do laço de dentro.

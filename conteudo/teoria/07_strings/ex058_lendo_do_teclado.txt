@@ -1,0 +1,17 @@
+Tudo o que se digita é texto
+
+O input para o programa até a pessoa apertar Enter e devolve o que ela
+digitou. O Python não tenta adivinhar se aquilo é um número: 007 pode ser um
+código, e um CEP pode começar com zero. Quem sabe é você, e por isso a
+conversão é sua.
+
+    texto = "7"
+    texto * 3        # '777'
+    int(texto) * 3   # 21
+
+Você pode passar um recado, que aparece antes do cursor: input("Seu nome:
+"). O Enter do fim não vem junto.
+
+Onde se erra: somar o que veio do input com um número dá TypeError, porque
+um é texto. E se a pessoa digitar algo que não é número, a conversão dá
+ValueError. Mais adiante, você verá como tratar isso.

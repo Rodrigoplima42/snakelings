@@ -1,0 +1,22 @@
+Por que criar uma exceção
+
+Com um ValueError, quem chama não sabe se o problema foi o que ele esperava
+ou outro qualquer. Um tipo próprio separa os casos: um except para o seu, e
+o resto continua a subir.
+
+Dá para partir de uma exceção mais específica. Assim, quem já tratava a de
+cima continua atendido:
+
+    class CepInvalido(ValueError):
+        pass
+
+    try:
+        raise CepInvalido("faltam números")
+    except ValueError as problema:
+        print(type(problema).__name__)   # CepInvalido
+
+O nome já conta o que houve, e por isso o corpo pode ficar vazio. A parte de
+guardar a mensagem vem pronta da classe de cima.
+
+Onde se erra: o raise só aceita exceções. Com um objeto de uma classe comum,
+dá TypeError: exceptions must derive from BaseException.

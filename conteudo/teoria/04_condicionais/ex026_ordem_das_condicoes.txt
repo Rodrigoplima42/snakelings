@@ -1,0 +1,23 @@
+Da mais exigente para a mais frouxa
+
+Como só o primeiro bloco verdadeiro roda, uma condição larga colocada antes
+esconde as mais específicas. Se a primeira pergunta é "tem mais de 0 anos?",
+ninguém chega à segunda.
+
+A ordem também trabalha a seu favor. Chegar ao segundo teste já quer dizer
+que o primeiro falhou, então não é preciso repetir:
+
+    def faixa(idade):
+        if idade < 12:
+            return "criança"
+        elif idade < 18:
+            return "adolescente"
+        return "adulto"
+
+    faixa(15)   # 'adolescente'
+
+Não foi preciso escrever idade >= 12 and idade < 18: quem tem menos de 12 já
+saiu na primeira.
+
+Onde se erra: esse engano não dá erro. Teste valores que deveriam cair em
+cada faixa, principalmente os das divisas.

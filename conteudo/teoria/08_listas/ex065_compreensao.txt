@@ -1,0 +1,19 @@
+Compreensões
+
+Uma compreensão resume um padrão que se repete muito: criar uma lista vazia,
+percorrer outra e ir acrescentando um resultado por item. Leia começando
+pelo for:
+
+    [len(palavra) for palavra in ["sol", "nuvem"]]   # [3, 5]
+
+"Para cada palavra na lista, guarde o tamanho dela." A lista original não
+muda, e a nova tem o mesmo número de itens.
+
+O que vem antes do for é calculado uma vez para cada item, e deve falar do
+item, no singular, e não da lista inteira.
+
+Onde se erra: fazer uma conta direto com a lista. O * a repete, e o + emenda
+duas listas. Nenhum dos dois entra nos itens.
+
+Se a compreensão ficar comprida demais para ler de uma vez, volte ao for
+comum. Ela existe para deixar o código mais claro.

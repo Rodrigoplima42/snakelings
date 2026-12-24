@@ -1,0 +1,17 @@
+O tipo decide o que o valor sabe fazer
+
+Todo valor tem um tipo, e é o tipo que diz o que cada operação significa. O
+mesmo + soma números e emenda textos:
+
+    2 + 2       # 4
+    "2" + "2"   # '22'
+    type(2.5)   # <class 'float'>
+
+Entre um texto e um número, o + poderia ser uma coisa ou a outra. O Python
+não adivinha: dá TypeError e deixa a decisão com você.
+
+O tipo pertence ao valor, e não à variável. O mesmo nome pode guardar um
+número agora e um texto depois.
+
+Onde se erra: na tela, 20 e "20" aparecem iguais com o print. Na dúvida, use
+type(valor) para ver qual dos dois você tem.

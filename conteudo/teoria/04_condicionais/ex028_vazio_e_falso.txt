@@ -1,0 +1,19 @@
+Todo valor vale como verdadeiro ou falso
+
+Quando a condição não é um True ou False, o Python a converte, como faz a
+função bool. A regra é simples: vazio, zero e None são falsos, e o resto é
+verdadeiro.
+
+    bool("")    # False
+    bool("0")   # True
+    bool([0])   # True
+
+"0" é um texto com um caractere, e [0] é uma lista com um item. Nenhum dos
+dois está vazio.
+
+Valer como verdadeiro não é o mesmo que ser igual a True. "oi" == True dá
+False, porque um é texto e o outro não.
+
+Onde se erra: quando o zero é uma resposta válida. Se a quantidade pode ser
+0 ou None, "não informada", um if simples trata os dois do mesmo jeito.
+Nesse caso, pergunte se o valor é None.

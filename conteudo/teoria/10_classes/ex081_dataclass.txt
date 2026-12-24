@@ -1,0 +1,23 @@
+O que o @dataclass escreve
+
+O @dataclass lê os campos listados e escreve métodos para você: o __init__,
+que recebe e guarda cada um, o __repr__, que mostra o objeto de forma
+legível, e o __eq__, que compara campo por campo.
+
+    from dataclasses import dataclass
+
+    @dataclass
+    class Moeda:
+        nome: str
+        centavos: int = 0
+
+    Moeda("real")   # Moeda(nome='real', centavos=0)
+
+Em uma classe comum, == só dá True para o mesmo objeto. Dois objetos com os
+mesmos dados são considerados diferentes, até alguém dizer como compará-los.
+
+Os tipos são anotações para quem lê e para as ferramentas. O Python não os
+confere ao rodar.
+
+Onde se erra: um campo com lista vazia como padrão é recusado, para ela não
+ser compartilhada. O certo é field(default_factory=list).

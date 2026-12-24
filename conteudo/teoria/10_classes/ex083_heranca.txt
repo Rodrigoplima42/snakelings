@@ -1,0 +1,24 @@
+Herança
+
+A herança diz que um tipo é um caso particular de outro: uma moto é um
+veículo. Quando o Python não acha um método na classe do objeto, procura na
+de cima. Isso vale para o __init__ também.
+
+    class Veiculo:
+        def ligar(self):
+            return "vrum"
+
+    class Moto(Veiculo):
+        pass
+
+    Moto().ligar()                # 'vrum'
+    isinstance(Moto(), Veiculo)   # True
+
+A classe de cima não ganha nada: os métodos novos ficam só na de baixo.
+
+Antes de herdar, faça a pergunta "é um?". Um carro é um veículo, mas um
+carro tem um motor. No segundo caso, guarde o motor em um atributo, em vez
+de herdar dele.
+
+Onde se erra: sem os parênteses e o nome, são duas classes sem relação, por
+mais parecidas que sejam.

@@ -1,0 +1,20 @@
+O que é um módulo
+
+Um módulo é um arquivo .py. O import roda esse arquivo uma vez e dá acesso
+ao que há nele por um nome. O ponto deixa claro de onde vem cada coisa e
+evita que nomes iguais de módulos diferentes se choquem.
+
+    import calendar
+    from statistics import mean
+
+    calendar.isleap(2028)   # True
+    mean([7, 8, 9])         # 8
+
+O segundo jeito traz só um nome, e ele é usado sem o ponto.
+
+O Python vem com uma biblioteca grande: datas, arquivos, estatística,
+internet. Antes de escrever algo comum, vale procurar se já existe. O que
+não vem junto se instala com o pip.
+
+Onde se erra: dar ao seu arquivo o nome de um módulo, como random.py. O
+import acha o seu primeiro, e nada do que você esperava está lá.

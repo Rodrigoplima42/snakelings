@@ -1,0 +1,19 @@
+O último não é o tamanho
+
+Em uma lista com n itens, as posições válidas vão de 0 a n - 1. O tamanho,
+que len dá, é sempre um a mais que a última posição.
+
+    cores = ["azul", "verde"]
+    len(cores)   # 2
+    cores[-1]    # 'verde'
+    cores[5:]    # []
+    cores[2]     # IndexError: list index out of range
+
+O Python prefere derrubar o programa a devolver um valor inventado. Em C, a
+mesma leitura traria lixo da memória, e o problema apareceria bem longe
+dali.
+
+Uma fatia fora dos limites é tolerada, e dá uma lista vazia.
+
+Onde se erra: pedir um item de uma lista vazia, que não tem nem a posição 0.
+Quando ela pode estar vazia, teste antes com um if.

@@ -1,0 +1,23 @@
+O que importa é ter o método
+
+Polimorfismo é tratar objetos diferentes do mesmo jeito. Quem chama só diz o
+que quer, e cada objeto responde à sua maneira. É o que evita uma fila de if
+perguntando a classe de cada um.
+
+    class Pix:
+        def taxa(self):
+            return 0
+
+    class Cartao:
+        def taxa(self):
+            return 3
+
+    [forma.taxa() for forma in (Pix(), Cartao())]   # [0, 3]
+
+Repare que as duas classes não têm nenhuma relação. O Python só confere se o
+método existe, na hora de chamar. É a ideia do pato: se anda e grasna como
+um pato, serve.
+
+Onde se erra: com herança, um método escrito com outro nome não substitui o
+de cima. Nada avisa: roda a versão herdada, e o resultado sai diferente do
+esperado.

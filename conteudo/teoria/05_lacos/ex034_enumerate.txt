@@ -1,0 +1,19 @@
+Item e posição ao mesmo tempo
+
+enumerate percorre o que você der e entrega pares: a posição e o item. Dá
+para ver os pares com list:
+
+    list(enumerate("abc"))   # [(0, 'a'), (1, 'b'), (2, 'c')]
+
+Com duas variáveis depois do for, cada par é separado, uma parte em cada
+uma. A posição vem primeiro, sempre.
+
+Sem ele, você precisaria de um contador à parte, aumentado a cada volta, ou
+de range com o tamanho da lista. Funciona, mas é mais longo e dá mais chance
+de errar.
+
+O começo diferente de zero é só para mostrar a pessoas, que contam a partir
+do 1. As posições de verdade continuam começando em 0.
+
+Onde se erra: inverter a ordem das variáveis, ou colocar uma só. Nesse caso,
+ela recebe o par inteiro.

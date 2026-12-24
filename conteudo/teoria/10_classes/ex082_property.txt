@@ -1,0 +1,22 @@
+Valores calculados
+
+Se um dado pode ser calculado a partir de outros, guardá-lo é criar duas
+versões da verdade: quando um muda, o outro fica velho. Uma propriedade faz
+a conta a cada leitura, e está sempre certa.
+
+    class Temperatura:
+        def __init__(self, celsius):
+            self.celsius = celsius
+
+        @property
+        def fahrenheit(self):
+            return self.celsius * 9 / 5 + 32
+
+    Temperatura(100).fahrenheit   # 212.0
+
+Para quem usa, parece um dado comum. Isso permite trocar um atributo por uma
+conta sem mudar o resto do programa.
+
+Onde se erra: chamá-la com parênteses, o que tenta chamar o resultado. E, do
+jeito acima, ela só pode ser lida: atribuir dá AttributeError. Se a conta
+for demorada, prefira um método comum, para ficar claro que há trabalho ali.

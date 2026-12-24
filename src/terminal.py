@@ -60,6 +60,7 @@ def _cor(codigo):
 verde = _cor(32)
 vermelho = _cor(31)
 amarelo = _cor(33)
+magenta = _cor(35)
 ciano = _cor(36)
 negrito = _cor(1)
 apagado = _cor(2)

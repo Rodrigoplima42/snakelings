@@ -1,0 +1,25 @@
+Arrumar a casa
+
+Há coisas que precisam ser desfeitas dê certo ou não: fechar um arquivo,
+soltar uma conexão, apagar um temporário. O finally garante isso em todos os
+caminhos: fim normal, exceção tratada, exceção que continua a subir e até
+return.
+
+    def testar():
+        try:
+            return "resultado"
+        finally:
+            print("limpeza")
+
+    print(testar())
+
+    # limpeza
+    # resultado
+
+O valor do return é calculado, o finally roda, e só então a função acaba.
+
+Uma linha comum depois do try não dá essa garantia: um return no meio do
+caminho a pula.
+
+Onde se erra: colocar um return dentro do finally. Ele substitui o que a
+função ia devolver e ainda engole a exceção, se houver uma.

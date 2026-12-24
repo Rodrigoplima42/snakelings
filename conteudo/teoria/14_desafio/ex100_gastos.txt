@@ -1,0 +1,30 @@
+Juntando as peças
+
+Um programa maior se organiza dividindo responsabilidades. Aqui, uma
+dataclass só guarda os dados de cada item, e a outra classe cuida da coleção
+e das regras.
+
+Três ideias ajudam:
+
+- Confira na entrada. Se nada inválido entra na lista, os outros métodos não
+  precisam se preocupar com isso.
+- Calcule em vez de guardar. Um total guardado à parte pode ficar
+  desatualizado, e uma propriedade, não. Uma propriedade pode usar outra.
+- Resolva um pedaço por vez. Os testes são a descrição do que se espera:
+  leia o primeiro, faça passar e só então vá ao próximo.
+
+    class Estante:
+        def __init__(self):
+            self.livros = []
+
+        def guardar(self, titulo):
+            if not titulo:
+                raise ValueError("livro sem título")
+            self.livros.append(titulo)
+
+        @property
+        def quantos(self):
+            return len(self.livros)
+
+Onde se erra: tentar escrever tudo e só então testar. Com cinco partes
+novas, fica difícil saber qual delas falhou.

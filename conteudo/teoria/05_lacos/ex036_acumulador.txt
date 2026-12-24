@@ -1,0 +1,19 @@
+O valor inicial de um acumulador
+
+Um acumulador é uma variável que começa com algo neutro e cresce a cada
+volta. Neutro é o valor que não muda o resultado: 0 para somas, 1 para
+multiplicações, "" para textos, [] para listas.
+
+    inverso = ""
+    for letra in "amor":
+        inverso = letra + inverso
+    inverso   # 'roma'
+
+Um valor inicial errado contamina tudo. E zero vezes qualquer coisa é zero,
+para sempre.
+
+Para as contas mais comuns, o Python já traz prontos sum, min e max.
+
+Onde se erra: criar o acumulador dentro do laço, o que o zera a cada volta.
+Outro engano é deixar o return no recuo do laço, e a função acaba logo na
+primeira volta.

@@ -1,0 +1,20 @@
+Por que um texto não muda
+
+Textos são imutáveis: depois de criados, ficam como estão. Isso permite que
+vários nomes apontem para o mesmo texto sem risco de um alterar o do outro,
+e que um texto sirva de chave em um dicionário.
+
+O que muda é a variável, que pode passar a se referir a um texto novo.
+Trocar o valor de um nome é permitido. Trocar uma letra dentro do valor,
+não: dá TypeError.
+
+    "banana".replace("a", "o")      # 'bonono'
+    "banana".replace("a", "o", 1)   # 'bonana'
+
+O replace troca todas as ocorrências, a menos que você diga quantas.
+
+Também dá para montar um texto novo com fatias e o +, aproveitando os
+pedaços que servem.
+
+Onde se erra: chamar o replace e não guardar o que ele devolve. O original
+continua igual.

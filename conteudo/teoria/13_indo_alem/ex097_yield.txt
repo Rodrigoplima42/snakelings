@@ -1,0 +1,24 @@
+Uma função que faz pausas
+
+Chamar uma função com yield não roda nada: devolve um gerador. Ele só
+trabalha quando alguém pede um valor, com next ou com um for, e para logo
+depois de entregar. As variáveis ficam guardadas para a próxima vez.
+
+    def pares():
+        n = 0
+        while True:
+            yield n
+            n += 2
+
+    fonte = pares()
+    next(fonte)   # 0
+    next(fonte)   # 2
+
+O laço é infinito, mas não trava, porque só anda quando pedem. Assim, dá
+para representar uma sequência sem fim ou ler um arquivo enorme com pouca
+memória.
+
+Quando a função acaba, o gerador acaba, e o for termina.
+
+Onde se erra: usar return onde se queria yield. A função devolve um valor
+só, e o que vem depois dele não roda.

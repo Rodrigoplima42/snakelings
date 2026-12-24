@@ -1,0 +1,21 @@
+Sair do laço ou só da volta
+
+break acaba com o laço inteiro: o programa segue pela linha depois dele.
+continue acaba só com a volta atual: o laço passa para o próximo item. Os
+dois ignoram o que faltava do bloco.
+
+O break é típico das buscas. Achou, não precisa continuar:
+
+    for n in range(10, 20):
+        if n % 7 == 0:
+            break
+    n   # 14
+
+O continue serve para descartar logo o que não interessa, deixando o resto
+do bloco sem um if em volta de tudo.
+
+Com um laço dentro do outro, eles valem só para o laço em que estão, o mais
+próximo.
+
+Onde se erra: a posição dentro do bloco. O que estiver depois de um continue
+não roda naquela volta, e o que estiver antes já rodou.

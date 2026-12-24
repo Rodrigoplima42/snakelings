@@ -1,0 +1,18 @@
+Dividir e quantas vezes cabe
+
+As duas divisões respondem a perguntas diferentes. A / pergunta "quanto
+dá?", e a resposta é sempre um float, mesmo quando a conta é exata. A //
+pergunta "quantas vezes cabe inteiro?".
+
+    10 / 2      # 5.0
+    135 // 60   # 2
+    -7 // 2     # -4
+
+135 minutos têm 2 horas cheias: é o tipo de pergunta em que a // aparece.
+
+Onde se erra: a // não corta a parte decimal, ela arredonda para baixo. Com
+positivos dá no mesmo, mas com negativos não: -7 / 2 é -3.5, e o inteiro
+logo abaixo é -4.
+
+Vale reparar no 5.0 também: se você precisa de um inteiro, por exemplo para
+uma posição de lista, a / não serve.

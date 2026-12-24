@@ -1,0 +1,14 @@
+Argumentos com nome
+
+O que se coloca entre os parênteses de uma função se chama argumento. No
+print, há dois tipos. Os valores soltos são o que vai aparecer. Os que têm
+nome, como sep, são ajustes de como mostrar.
+
+O print tem dois ajustes principais: sep, o que vai entre os valores, e end,
+o que vai depois do último. Se você não disser nada, sep é um espaço e end é
+uma quebra de linha. É por isso que cada print começa em uma linha nova.
+
+    print(1, 2, 3, sep=" < ")   # 1 < 2 < 3
+
+Onde se erra: esquecer as aspas do separador, ou colocar o ajuste antes dos
+valores. Os argumentos com nome ficam no fim.

@@ -1,0 +1,19 @@
+Parâmetros opcionais
+
+Um valor padrão torna o parâmetro opcional. Muitas funções do Python
+funcionam assim. O round, por exemplo, arredonda para inteiro, a menos que
+você diga quantas casas quer:
+
+    round(3.14159)      # 3
+    round(3.14159, 2)   # 3.14
+
+Os obrigatórios vêm primeiro por causa da ligação por posição. Se um
+opcional viesse antes, uma chamada com um valor só seria ambígua: ele é para
+o opcional ou para o obrigatório? O Python evita a dúvida recusando a
+definição.
+
+Um bom valor padrão é o que a maioria das chamadas usaria.
+
+Onde se erra: mudar a ordem dos parâmetros de uma função que já é usada. As
+chamadas antigas continuam ligando pela posição, agora com os valores
+trocados.

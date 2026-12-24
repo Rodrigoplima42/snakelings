@@ -5,6 +5,7 @@ from pathlib import Path
 
 from executor import Situacao
 from explicador import explicar
+from realce import colorir
 from terminal import amarelo, apagado, ciano, negrito, verde, vermelho
 
 MAX_LINHAS_SEM_FIM = 8
@@ -87,6 +88,15 @@ def dicas(exercicio, r, quantas):
     for numero, dica in enumerate(exercicio.dicas[: max(quantas, 0)], start=1):
         print(amarelo(negrito(f"Dica {numero} de {total}")))
         _recuado(dica)
+
+
+def teoria(exercicio):
+    """O botão de teoria: o que está por trás do exercício, sem entregar a resposta."""
+    titulo, _, texto = exercicio.teoria.partition("\n")
+    print(amarelo(negrito(f"Teoria: {titulo}")) + "\n")
+    for linha in texto.strip("\n").split("\n"):
+        # Os exemplos de código são as linhas recuadas.
+        print("  " + (colorir(linha) if linha.startswith("    ") else linha) if linha else "")
 
 
 def _recuado(texto):

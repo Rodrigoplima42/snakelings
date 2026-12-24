@@ -1,0 +1,19 @@
+return entrega, print mostra
+
+O print é uma saída para pessoas lerem. O programa não consegue pegar de
+volta o que foi impresso. O return entrega o valor a quem chamou, que pode
+guardá-lo, somá-lo ou passá-lo adiante.
+
+    def maior(a, b):
+        if a > b:
+            return a
+        return b
+
+    maior(3, 8) * 10   # 80
+
+O return também encerra a função na hora. Por isso, o segundo não precisou
+de um else: se o primeiro rodou, a função já acabou.
+
+Uma função que chega ao fim sem return devolve None. Se aparecer um None
+inesperado na tela, ou um erro que fala de NoneType, procure um return que
+ficou faltando.

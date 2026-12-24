@@ -1,0 +1,19 @@
+Como um dicionário funciona
+
+Em uma lista, você acha pela posição. Em um dicionário, pela chave. Ele
+calcula, a partir da chave, onde o valor está guardado, e vai direto lá. Por
+isso é rápido mesmo com milhões de itens.
+
+    precos = {"pão": 1, "leite": 5}
+    "pão" in precos      # True
+    5 in precos          # False
+    precos.get("bolo")   # None
+
+O in procura entre as chaves, e não entre os valores. O get sem segundo
+valor devolve None quando não acha.
+
+As chaves não se repetem e precisam ser de um tipo que não muda, como
+textos, números e tuplas.
+
+Use os colchetes quando a chave deveria existir, porque aí o KeyError revela
+um engano. Use o get quando a falta dela é normal.

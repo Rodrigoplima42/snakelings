@@ -1,0 +1,16 @@
+Uma ordem e uma pergunta
+
+O = é uma ordem: "guarde isto neste nome". O == é uma pergunta: "são
+iguais?", e a resposta é True ou False.
+
+    x = 5
+    x == 5   # True
+    x == 8   # False
+
+O if precisa de uma resposta para decidir. Uma ordem não responde nada, e
+por isso o Python recusa o = ali, com erro de sintaxe. Em C, a mesma troca é
+aceita: a variável muda de valor e o if segue o caminho errado. É um dos
+enganos mais famosos da programação, e o Python escolheu impedi-lo.
+
+Onde se erra: o contrário também acontece, e sem erro. Uma linha com x == 10
+sozinha faz a pergunta, joga a resposta fora e não guarda nada.

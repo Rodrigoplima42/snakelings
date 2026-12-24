@@ -1,0 +1,16 @@
+Igualdade e identidade
+
+O == compara o conteúdo. O is pergunta se os dois nomes apontam para o mesmo
+objeto na memória. Duas listas podem ter o mesmo conteúdo e ser duas listas:
+
+    a = [1, 2]
+    b = [1, 2]
+    a == b   # True
+    a is b   # False
+
+O perigo é que o is às vezes parece funcionar. Para economizar memória, o
+Python reaproveita números pequenos e alguns textos, e aí o is dá True. Com
+um texto lido do teclado ou de um arquivo, o objeto é outro, e dá False.
+
+Com None o is é seguro, porque existe um único None no programa inteiro. É o
+costume: x is None, ou x is not None.

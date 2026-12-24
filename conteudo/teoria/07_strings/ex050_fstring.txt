@@ -1,0 +1,19 @@
+O que cabe entre as chaves
+
+O f antes das aspas avisa que há código dentro do texto. O Python calcula o
+que está entre as chaves, transforma em texto e coloca ali. Pode ser uma
+variável, uma conta ou até uma chamada de função:
+
+    preco = 4
+    f"3 cafés: {preco * 3} reais"   # '3 cafés: 12 reais'
+    f"{preco=}"                     # 'preco=4'
+
+O segundo jeito, com um = no fim, mostra o nome junto com o valor. É ótimo
+para investigar um problema.
+
+O texto é montado na hora em que a linha roda. Se a variável mudar depois,
+ele não muda junto.
+
+Onde se erra: sem o f, as chaves são caracteres comuns, e o Python não
+avisa. Para mostrar uma chave de verdade em um texto com f, escreva-a duas
+vezes: {{.

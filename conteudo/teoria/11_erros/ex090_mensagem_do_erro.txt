@@ -1,0 +1,18 @@
+A exceção é um objeto
+
+A exceção carrega informações sobre o que aconteceu. Com as, você dá um nome
+a ela e pode usá-las:
+
+    try:
+        [10, 20][5]
+    except IndexError as problema:
+        print(type(problema).__name__)   # IndexError
+        print(problema)                  # list index out of range
+
+Serve para registrar o erro, mostrar algo melhor à pessoa ou decidir o que
+fazer. Se, depois de olhar, você não puder resolver, um raise sozinho dentro
+do except lança a mesma exceção de novo.
+
+Onde se erra: o nome criado com as só existe dentro daquele except. O Python
+o apaga no fim do bloco. Se a informação for necessária depois, guarde-a em
+outra variável, como se faz com qualquer resultado.

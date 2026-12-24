@@ -1,0 +1,22 @@
+Como o match escolhe
+
+O match pega um valor e o compara com cada case, de cima para baixo. Roda o
+primeiro que combinar, e só ele. Não é preciso um break, como no switch de
+outras linguagens. O match existe desde o Python 3.10.
+
+    def aviso(codigo):
+        match codigo:
+            case 200:
+                return "deu certo"
+            case 404 | 410:
+                return "não existe"
+            case _:
+                return "não conheço"
+
+    aviso(410)   # 'não existe'
+
+Se nenhum case combinar, nada acontece e nada avisa. Uma função assim
+termina sem return e devolve None. O case _ existe para isso.
+
+Onde se erra: um nome solto depois de case não compara com a variável de
+mesmo nome. Ele aceita qualquer valor e o guarda ali.

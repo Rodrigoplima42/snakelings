@@ -1,0 +1,18 @@
+Primeiro a direita, depois a esquerda
+
+Em toda atribuição, o Python calcula tudo o que está à direita do = e só
+depois mexe nos nomes da esquerda. Com vários nomes, isso faz diferença:
+todas as contas usam os valores antigos.
+
+    x, y = 10, 3
+    x, y = x - y, x + y
+    x, y   # (7, 13)
+
+O segundo valor foi 13, e não 10, porque o x da conta ainda era o antigo.
+
+Em duas linhas separadas é diferente: quando a segunda roda, a primeira já
+mudou uma das variáveis, e o valor anterior dela se perdeu. Em muitas
+linguagens, a saída é guardar esse valor em uma terceira variável.
+
+Onde se erra: a quantidade de nomes e de valores precisa ser igual, senão dá
+ValueError.

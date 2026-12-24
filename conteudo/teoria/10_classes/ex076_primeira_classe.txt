@@ -1,0 +1,22 @@
+Classe e objeto
+
+A classe é o molde, e o objeto é o que sai dele. Um objeto junta dados e as
+funções que trabalham com eles. Você já usa vários: um texto é um objeto da
+classe str.
+
+    class Contador:
+        def __init__(self, inicio):
+            self.valor = inicio
+
+    voltas = Contador(10)
+    voltas.valor   # 10
+
+Ao chamar a classe, o Python cria um objeto vazio e chama o __init__,
+passando esse objeto como primeiro valor, antes dos seus. É nele que se
+guardam os dados.
+
+self é só um nome, mas todos usam esse, e vale a pena seguir.
+
+Onde se erra: se o __init__ não reserva lugar para o objeto, a conta não
+fecha. Daí a mensagem que parece errada: você passou dois valores, e o
+Python diz que recebeu três.

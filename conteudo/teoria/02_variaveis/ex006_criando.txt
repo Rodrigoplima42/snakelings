@@ -1,0 +1,19 @@
+Uma variável é um nome
+
+Uma variável não é uma caixa com o valor dentro: é uma etiqueta presa a ele.
+O = quer dizer "de agora em diante, este nome se refere a este valor". Não é
+uma igualdade da matemática.
+
+    x = 5
+    y = x
+    x = 9
+    y   # 5
+
+Aqui, y ganhou o valor que x tinha naquele momento. Quando x passa a se
+referir a outro valor, y não fica sabendo.
+
+O programa roda de cima para baixo. Um nome só existe depois da linha que o
+cria, e usá-lo antes dá NameError.
+
+Onde se erra: um erro de digitação no nome também dá NameError. Para o
+Python, preco e preço são dois nomes sem relação.

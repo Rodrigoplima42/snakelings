@@ -1,0 +1,21 @@
+Contas com conjuntos
+
+São as operações da matemática: união, interseção e diferença. Todas
+devolvem um conjunto novo.
+
+    a = {1, 2, 3}
+    b = {3, 4}
+    a | b         # {1, 2, 3, 4}
+    a - b         # {1, 2}
+    b - a         # {4}
+    a ^ b         # {1, 2, 4}
+    {1, 2} <= a   # True
+
+Na diferença, a ordem importa. O ^ dá o que está em só um dos dois, e o <=
+pergunta se todos os itens de um estão no outro.
+
+O + não existe para conjuntos. Nas listas ele emenda, mantendo as
+repetições, e isso não faria sentido aqui.
+
+Muitas perguntas do dia a dia são isso: quem veio nos dois dias, o que falta
+na lista de compras, quais alunos ainda não entregaram.

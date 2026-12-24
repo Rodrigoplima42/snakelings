@@ -1,0 +1,19 @@
+Calcular só quando pedem
+
+Uma lista calcula e guarda todos os valores de uma vez. Um gerador guarda só
+a receita e o ponto em que está: cada valor é calculado, entregue e
+esquecido. Não há como voltar.
+
+    quadrados = (n * n for n in [1, 2, 3])
+    sum(quadrados)   # 14
+    sum(quadrados)   # 0
+
+A segunda soma não dá erro. O gerador já estava no fim, e a soma de nada é
+zero.
+
+Quando os valores serão usados uma vez só, o gerador é a escolha econômica,
+e dentro de uma chamada nem precisa de parênteses próprios: sum(n * n for n
+in numeros).
+
+Onde se erra: zip, enumerate, map e um arquivo aberto se comportam do mesmo
+jeito. Se na segunda passada tudo parece vazio, é isso.

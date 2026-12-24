@@ -16,6 +16,7 @@ class Interativo:
         self.terminal = terminal
         self.aviso = ""
         self.confirmando_recomeco = False
+        self.na_teoria = False
 
     def rodar(self, inicial):
         self.ir_para(inicial)
@@ -30,8 +31,10 @@ class Interativo:
     def tratar(self, tecla):
         """Devolve False quando é hora de sair."""
         confirmou = self.confirmando_recomeco and tecla == "r"
+        estava_na_teoria = self.na_teoria
         if tecla != ENTER:
             self.confirmando_recomeco = False
+            self.na_teoria = False
             self.aviso = ""
         match tecla:
             case "d":
@@ -39,6 +42,9 @@ class Interativo:
                     self.aviso = "Essas são todas as dicas deste exercício."
                 else:
                     self.dicas_visiveis += 1
+                self.desenhar()
+            case "e":
+                self.na_teoria = not estava_na_teoria
                 self.desenhar()
             case "n" if not self.resultado.passou:
                 self.aviso = "Este ainda não passou. Para deixar para depois, aperte p."
@@ -58,6 +64,8 @@ class Interativo:
                 self.confirmar_recomeco_de_tudo()
             case "s" | "q" | "":  # o vazio é o FIM da entrada
                 return False
+            case _:
+                self.na_teoria = estava_na_teoria  # a tela continua como está
         return True
 
     def avancar(self):
@@ -77,6 +85,7 @@ class Interativo:
     def avaliar(self):
         self.aviso = ""
         self.confirmando_recomeco = False
+        self.na_teoria = False
         limpar()
         tela.cabecalho(self.curso, self.atual)
         print(apagado("Rodando..."))
@@ -91,26 +100,34 @@ class Interativo:
     def desenhar(self):
         limpar()
         tela.cabecalho(self.curso, self.atual)
+        if self.na_teoria:
+            tela.teoria(self.atual)
+        else:
+            self.desenhar_resultado()
+        if self.aviso:
+            print("\n" + amarelo(self.aviso))
+        print("\n" + self.botoes(), flush=True)
+
+    def desenhar_resultado(self):
         tela.resultado(self.resultado)
         if self.resultado.passou:
             tela.solucao(self.atual)
         if self.dicas_visiveis:
             tela.dicas(self.atual, self.resultado, self.dicas_visiveis)
-        if self.aviso:
-            print("\n" + amarelo(self.aviso))
-        print("\n" + self.botoes(), flush=True)
 
     def botoes(self):
-        opcoes = {
+        """Em duas linhas, para caber em 80 colunas: as do exercício e as do curso."""
+        do_exercicio = {
             "d": "mais dica" if self.dicas_visiveis else "dica",
+            "e": "voltar" if self.na_teoria else "teoria",
             **({"n": "próximo"} if self.resultado.passou else {"p": "pular"}),
-            "l": "lista",
-            "r": "recomeçar",
-            "t": "resetar tudo",
-            "s": "sair",
         }
-        linha = "  ".join(f"{negrito(f'[{tecla}]')} {nome}" for tecla, nome in opcoes.items())
-        return linha if self.terminal.tecla_direta else linha + apagado("  (tecla + Enter)")
+        do_curso = {"l": "lista", "r": "recomeçar", "t": "resetar tudo", "s": "sair"}
+        linhas = "\n".join(
+            "  ".join(f"{negrito(f'[{tecla}]')} {nome}" for tecla, nome in opcoes.items())
+            for opcoes in (do_exercicio, do_curso)
+        )
+        return linhas if self.terminal.tecla_direta else linhas + apagado("  (tecla + Enter)")
 
     def escolher_no_mapa(self):
         limpar()

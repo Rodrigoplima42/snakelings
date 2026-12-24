@@ -1,0 +1,21 @@
+Quando usar uma tupla
+
+Uma lista é uma coleção que cresce e diminui, em geral de itens do mesmo
+tipo. Uma tupla é um registro de tamanho fixo, em que cada posição tem um
+significado: latitude e longitude, dia e mês.
+
+    cor = (255, 128, 0)
+    vermelho, verde, azul = cor
+    verde   # 128
+
+Por não mudar, ela pode ser chave de dicionário, o que uma lista não pode. E
+quem recebe uma tupla sabe que ninguém vai alterá-la.
+
+Quem cria a tupla é a vírgula, e não os parênteses. Isso aparece quando há
+um item só:
+
+    (5)    # 5
+    (5,)   # (5,)
+
+Onde se erra: se há uma lista dentro da tupla, essa lista ainda pode mudar.
+O que está fixo são os itens da tupla.

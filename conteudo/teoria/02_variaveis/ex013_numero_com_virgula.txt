@@ -1,0 +1,19 @@
+O que a vírgula faz
+
+O ponto como separador decimal vem do inglês, e quase todas as linguagens o
+adotam. A vírgula já tem trabalho: separar itens. Dois valores com uma
+vírgula entre eles formam uma tupla, um grupo de valores.
+
+    par = 2, 5
+    type(par)   # <class 'tuple'>
+    len(par)    # 2
+
+Repare que o Python não reclama, porque o código é válido. Só não é o que se
+queria, e o problema aparece mais tarde, em uma conta.
+
+Onde se erra: uma vírgula esquecida no fim, como em x = 5, também cria uma
+tupla, com um item só.
+
+Para ler melhor um número grande, use _ no lugar do ponto dos milhares:
+
+    1_000_000 + 1   # 1000001

@@ -1,0 +1,23 @@
+O que o ponto faz
+
+Quando você escreve objeto.metodo(), o Python acha a função na classe e
+passa o objeto como primeiro valor. As duas últimas linhas fazem o mesmo:
+
+    class Lampada:
+        def __init__(self):
+            self.acesa = False
+
+        def alternar(self):
+            self.acesa = not self.acesa
+
+    quarto = Lampada()
+    quarto.alternar()
+    Lampada.alternar(quarto)
+    quarto.acesa   # False
+
+É assim que um método escrito uma vez serve a todos os objetos: o self diz
+de qual deles se trata.
+
+Um nome sem self é procurado na função e depois no arquivo, nunca no objeto.
+O Python não supõe que você queria o atributo, e por isso dá NameError. Em
+Java e C++, o objeto pode ficar subentendido. Aqui, é sempre explícito.

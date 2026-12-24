@@ -1,0 +1,18 @@
+Ordenar por um critério
+
+Sem outra instrução, o sorted compara os próprios itens. Com tuplas, ele
+compara o primeiro valor de cada uma e só olha o segundo em caso de empate.
+
+O key muda o que é comparado. A função recebe um item e devolve o valor a
+usar. Os itens saem intactos, só em outra ordem:
+
+    sorted([13, 21, 40], key=lambda n: n % 10)   # [40, 21, 13]
+    max([-9, 4], key=abs)                        # -9
+
+O primeiro ordena pelo último algarismo. O segundo acha o mais distante do
+zero.
+
+lambda n: n % 10 é uma função que recebe n e devolve a conta, sem escrever
+return. Só cabe uma expressão. Se precisar de mais, use def.
+
+Empates mantêm a ordem original. Para inverter, há reverse=True.

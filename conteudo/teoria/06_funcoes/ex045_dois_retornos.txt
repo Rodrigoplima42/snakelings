@@ -1,0 +1,19 @@
+Tuplas e desempacotamento
+
+Uma função sempre devolve um objeto só. Quando você escreve valores
+separados por vírgula no return, a vírgula cria uma tupla, e é essa tupla
+que sai da função.
+
+Quem chama escolhe como receber. Com uma variável, ela guarda a tupla
+inteira. Com duas, o Python desempacota: a primeira recebe o primeiro valor,
+e a segunda, o segundo.
+
+    quociente, resto = divmod(17, 5)
+    quociente   # 3
+    resto       # 2
+
+Aqui, a função pronta divmod devolve os dois resultados de uma divisão.
+
+Onde se erra: a quantidade precisa bater. Três valores em duas variáveis dá
+ValueError. Se um deles não interessa, o costume é recebê-lo em uma variável
+chamada _.

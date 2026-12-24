@@ -1,0 +1,23 @@
+De quem é cada nome
+
+Cada chamada de função tem seu próprio espaço de nomes, o escopo local, que
+some quando ela acaba. Assim, uma função não estraga sem querer as variáveis
+da outra.
+
+Ler um nome de fora é permitido:
+
+    taxa = 10
+
+    def com_taxa(valor):
+        return valor + taxa
+
+    com_taxa(5)   # 15
+
+Já atribuir é diferente. Se em qualquer ponto da função houver uma
+atribuição a um nome, ele é local na função inteira. Como um atalho do tipo
++= precisa ler antes de guardar, ele tenta ler um nome local que ainda não
+tem valor, e dá UnboundLocalError.
+
+Existe a palavra global, que muda isso, mas ela esconde de quem chama o que
+a função altera. Receber por parâmetro e devolver com return deixa tudo à
+vista.

@@ -1,0 +1,22 @@
+Listas dentro de listas
+
+Em tabela[linha][coluna], o primeiro par de colchetes devolve uma lista, e o
+segundo escolhe um item dela.
+
+    jogo = [["X", "O"], ["O", "X"]]
+    jogo[1]      # ['O', 'X']
+    jogo[1][0]   # 'O'
+
+O * de uma lista repete as referências, e não os objetos. Com valores que
+não mudam, como em [0] * 3, tanto faz. Com listas dentro, todas as posições
+apontam para a mesma:
+
+    linhas = [["-"]] * 3
+    linhas[0] is linhas[2]   # True
+
+Para ter linhas independentes, a lista de dentro precisa ser criada de novo
+a cada volta de um laço, porque os colchetes criam uma lista nova sempre que
+rodam.
+
+Onde se erra: ao imprimir logo depois de criar, as duas versões parecem
+iguais. A diferença só aparece na primeira mudança.

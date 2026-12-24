@@ -1,0 +1,20 @@
+Onde o bloco começa e termina
+
+O bloco começa na primeira linha recuada depois dos dois pontos e termina na
+primeira linha que volta ao recuo anterior. Não há nenhuma palavra para
+fechar.
+
+    chove = False
+    if chove:
+        print("Leve o guarda-chuva")
+        print("Cuidado com as poças")
+    print("Boa viagem")
+
+Aqui, só aparece "Boa viagem". As duas primeiras linhas são do bloco, e a
+última, não.
+
+Depois dos dois pontos é preciso haver pelo menos uma linha recuada, senão
+dá IndentationError. E todas as linhas do bloco precisam ter o mesmo recuo.
+
+Onde se erra: o pior caso é o que não dá erro. Uma linha com recuo a mais ou
+a menos muda de bloco, e o programa roda, mas faz outra coisa.

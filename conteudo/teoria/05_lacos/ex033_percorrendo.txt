@@ -1,0 +1,19 @@
+O for entrega os itens
+
+Em muitas linguagens, o laço conta posições e você busca o item com elas. O
+for do Python pula essa etapa: a cada volta, a variável já é o próximo item.
+O mesmo vale para tudo o que pode ser percorrido, como um texto, que entrega
+uma letra por vez.
+
+    for letra in "sol":
+        print(letra)
+
+    # s
+    # o
+    # l
+
+O nome da variável é você quem escolhe. O costume é o singular: letra in
+palavra, aluno in alunos. Ajuda a lembrar que ali há um só.
+
+Onde se erra: usar o item como se fosse a posição. As posições de uma lista
+são números, e colocar um texto entre os colchetes dá TypeError.

@@ -1,0 +1,23 @@
+Por que não usar só textos
+
+Com textos soltos, um erro de digitação é um valor válido: a comparação dá
+False, e ninguém percebe. Com um Enum, um nome errado não existe, e o Python
+avisa na hora, com AttributeError.
+
+    from enum import Enum
+
+    class Naipe(Enum):
+        OUROS = "o"
+        COPAS = "c"
+
+    Naipe("c") is Naipe.COPAS       # True
+    Naipe.COPAS == "c"              # False
+    [naipe.name for naipe in Naipe] # ['OUROS', 'COPAS']
+
+Chamar o Enum com um valor faz o caminho de volta, útil para o que vem de um
+arquivo ou do teclado. E dá para percorrer todas as opções.
+
+O tipo também documenta: quem lê a classe sabe todas as possibilidades.
+
+Onde se erra: misturar a opção com o valor dela. Converta na entrada e, dali
+em diante, use só as opções.

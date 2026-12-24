@@ -1,0 +1,18 @@
+Um dos dois, nunca os dois
+
+O if com else divide o caminho em dois, e exatamente um deles roda. O else
+não leva condição: ele é "todo o resto", ou seja, tudo o que não passou no
+if.
+
+    senha = "1234"
+    if len(senha) >= 8:
+        print("Senha boa")
+    else:
+        print("Senha curta")
+
+É pelo recuo que o Python sabe de qual if é o else, o que importa quando há
+um if dentro do outro. Por isso os dois ficam exatamente na mesma coluna.
+
+Onde se erra: um else no meio do caminho entre dois recuos não combina com
+nenhum if. A mensagem é unindent does not match any outer indentation level,
+ou seja, "este recuo não bate com nenhum dos de fora".

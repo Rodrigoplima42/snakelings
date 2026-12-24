@@ -1,0 +1,20 @@
+Uma cadeia de condições
+
+if, elif e else formam uma cadeia só. O Python desce testando, roda o
+primeiro bloco cuja condição for verdadeira e pula o resto. No máximo um
+bloco roda. Pode haver quantos elif você quiser, e o else no fim é opcional.
+
+    hora = 15
+    if hora < 12:
+        print("Bom dia")
+    elif hora < 18:
+        print("Boa tarde")
+    else:
+        print("Boa noite")
+
+Vários if separados são outra coisa: cada um é testado por conta própria, e
+mais de um pode rodar. Trocando o elif por if, às 9 horas apareceriam "Bom
+dia" e "Boa tarde".
+
+Onde se erra: escrever else if, como em outras linguagens. No Python, o else
+pede dois pontos logo depois dele.

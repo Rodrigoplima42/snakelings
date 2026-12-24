@@ -1,0 +1,27 @@
+Uma função que embrulha outra
+
+Escrever @gritar acima de um def é um atalho para: crie a função e depois
+troque-a pelo que o decorador devolver. A partir daí, quem chama pelo nome
+chama a versão nova, que por dentro usa a original.
+
+    def gritar(funcao):
+        def nova(nome):
+            texto = funcao(nome)
+            return texto.upper()
+
+        return nova
+
+    @gritar
+    def saudar(nome):
+        return f"oi, {nome}"
+
+    saudar("ana")   # 'OI, ANA'
+
+A função de dentro lembra de funcao mesmo depois que gritar terminou. Isso
+se chama closure.
+
+Serve para o que se repete em volta de muitas funções: medir tempo,
+registrar, conferir permissão.
+
+Onde se erra: a versão nova substitui tudo, inclusive o valor devolvido. O
+que ela não entregar a quem chamou se perde, e no lugar vem None.

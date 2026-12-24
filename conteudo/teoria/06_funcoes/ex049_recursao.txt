@@ -1,0 +1,19 @@
+Pensar em recursão
+
+Uma função recursiva resolve um problema pedindo a si mesma a resposta de um
+problema menor. São sempre duas partes: o caso base, que tem resposta
+direta, e o passo, que se aproxima dele.
+
+    def algarismos(n):
+        if n < 10:
+            return 1
+        return 1 + algarismos(n // 10)
+
+    algarismos(4096)   # 4
+
+Cada chamada fica parada, esperando a seguinte responder. Quando o caso base
+responde, as contas se completam de trás para a frente.
+
+Essas chamadas em espera ocupam memória, e por isso o Python limita a fila a
+mais ou menos mil. Passando disso, dá RecursionError, que quase sempre quer
+dizer que falta o caso base, ou que o passo não chega até ele.

@@ -1,0 +1,19 @@
+Exceções são uma família
+
+Cada exceção é uma classe, e elas formam uma árvore. Um except segura a
+classe indicada e todas as que descendem dela. No topo das comuns está
+Exception.
+
+    issubclass(ZeroDivisionError, ArithmeticError)   # True
+    issubclass(ArithmeticError, Exception)           # True
+
+Dá para tratar vários tipos no mesmo except, entre parênteses, ou ter um
+except para cada um. Vale o primeiro que servir.
+
+Para descobrir qual usar, leia a última linha do erro: o nome antes dos dois
+pontos é a classe da exceção.
+
+Onde se erra: usar except sozinho, ou except Exception, para "garantir".
+Isso segura também os enganos do próprio código, como um nome digitado
+errado, e o programa segue com um resultado falso. Segure só o que você sabe
+tratar.

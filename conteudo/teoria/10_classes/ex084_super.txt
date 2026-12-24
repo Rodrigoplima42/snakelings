@@ -1,0 +1,22 @@
+Aproveitar o que a de cima faz
+
+Quando a classe de baixo tem um método com o mesmo nome, ele substitui o da
+de cima, por inteiro. O super() dá acesso à versão substituída, para
+acrescentar em vez de refazer. Vale para qualquer método:
+
+    class Cafe:
+        def nome(self):
+            return "café"
+
+    class CafeComLeite(Cafe):
+        def nome(self):
+            return super().nome() + " com leite"
+
+    CafeComLeite().nome()   # 'café com leite'
+
+No __init__ isso é quase obrigatório. É nele que a classe de cima cria os
+atributos dela, e sem essa chamada eles não existem. O costume é fazê-la na
+primeira linha.
+
+Onde se erra: passar self para o método chamado com super(). Ele já vai
+sozinho. E é preciso passar os outros valores que a classe de cima espera.

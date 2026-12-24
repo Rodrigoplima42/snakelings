@@ -1,0 +1,22 @@
+Definir não é executar
+
+O def cria a função e guarda o bloco dela com aquele nome. Nada do bloco
+roda nesse momento. Ele só roda quando alguém chama a função, e roda de novo
+a cada chamada.
+
+    def avisar():
+        print("Volto já")
+
+    print("A função existe, mas não rodou")
+    avisar()
+
+Primeiro aparece a frase do print, e só depois "Volto já".
+
+O def também é uma linha do programa. Antes de ela rodar, o nome não existe,
+e chamar a função dá NameError.
+
+A vantagem é escrever uma vez e usar em vários lugares. Se algo mudar, muda
+em um lugar só, e o nome da função ainda explica o que o bloco faz.
+
+Onde se erra: esquecer os parênteses vazios. Eles são obrigatórios mesmo
+quando a função não recebe nada.

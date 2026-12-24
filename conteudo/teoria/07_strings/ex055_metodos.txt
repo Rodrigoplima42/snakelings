@@ -1,0 +1,21 @@
+Métodos de texto
+
+Um método é uma função que pertence a um valor, chamada com um ponto. Como o
+texto não muda, todos os métodos dele devolvem um resultado novo, e cabe a
+você guardá-lo.
+
+Como o resultado também é um texto, dá para emendar um método no outro. A
+leitura é da esquerda para a direita:
+
+    "Ana Maria".lower()                # 'ana maria'
+    "relatorio.pdf".endswith(".pdf")   # True
+    "  oi ".strip().capitalize()       # 'Oi'
+    "arara".count("a")                 # 3
+
+O strip só limpa as pontas. Os espaços do meio ficam.
+
+Um uso clássico é padronizar o que a pessoa digitou antes de comparar: " Sim
+" e "sim" passam a ser iguais.
+
+Onde se erra: esquecer os parênteses. Sem eles, você tem o método, e não o
+texto novo.

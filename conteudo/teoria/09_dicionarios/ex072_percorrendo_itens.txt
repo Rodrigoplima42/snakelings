@@ -1,0 +1,17 @@
+Três jeitos de percorrer
+
+Percorrido sozinho, um dicionário entrega as chaves. Os métodos values e
+items entregam só os valores ou os dois, em pares:
+
+    estoque = {"lápis": 3, "caneta": 5}
+    list(estoque)             # ['lápis', 'caneta']
+    list(estoque.values())    # [3, 5]
+    sum(estoque.values())     # 8
+
+Colocar duas variáveis no for sem o items não muda o que o dicionário
+entrega. O Python recebe uma chave, que é um texto, e tenta separá-la em
+duas partes, uma letra em cada. Daí a mensagem too many values to unpack.
+
+Onde se erra: com chaves de exatamente duas letras, como "SP", essa
+separação dá certo, e cada variável fica com uma letra. Também dá erro
+acrescentar ou tirar chaves enquanto se percorre.

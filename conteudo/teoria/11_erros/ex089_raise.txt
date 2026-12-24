@@ -1,0 +1,22 @@
+Avisar que não dá
+
+Uma função pode receber um pedido impossível. Devolver um valor combinado,
+como -1 ou None, depende de quem chamou lembrar de conferir. Uma exceção não
+pode ser ignorada por esquecimento.
+
+O raise interrompe a função no ato, como um return, mas o que sai é o erro:
+
+    def agendar(hora):
+        if not 0 <= hora <= 23:
+            raise ValueError(f"hora inválida: {hora}")
+        return f"marcado às {hora}h"
+
+    agendar(9)    # 'marcado às 9h'
+    agendar(25)   # ValueError: hora inválida: 25
+
+O costume é conferir logo no começo. Dali em diante, a função trabalha
+sabendo que está tudo certo.
+
+ValueError é para um valor que não serve, e TypeError, para um tipo que não
+serve. Na mensagem, diga o que veio de errado: ela será lida por alguém
+tentando entender o problema.

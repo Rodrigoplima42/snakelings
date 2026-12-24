@@ -1,0 +1,17 @@
+Verdadeiro, falso e nada
+
+True e False são os dois valores do tipo bool. São o resultado de toda
+comparação, e é deles que o if e o while vivem.
+
+    3 > 2       # True
+    "a" == "b"  # False
+    None == 0   # False
+
+None quer dizer "não há valor". Não é o mesmo que zero nem que um texto
+vazio: uma nota 0 é uma nota, e None é a falta dela. É também o que uma
+função devolve quando não devolve nada.
+
+Os três são palavras da linguagem, escritas exatamente assim. Em minúsculas,
+true é só um nome qualquer, que ninguém criou, e dá NameError.
+
+Onde se erra: colocar aspas. "False" é um texto, e não o valor falso.

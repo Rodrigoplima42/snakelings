@@ -1,0 +1,21 @@
+Nomes apontam para objetos
+
+Uma variável não contém a lista: aponta para ela. O = copia a seta, e não o
+que está na ponta. Com números e textos isso não se nota, porque eles nunca
+mudam. Com listas, sim.
+
+É também por isso que uma função consegue alterar a lista de quem a chamou:
+
+    def zerar_primeiro(lista):
+        lista[0] = 0
+
+    notas = [7, 8]
+    zerar_primeiro(notas)
+    notas   # [0, 8]
+
+Às vezes é o que se quer, e às vezes é um susto. Quando a original precisa
+ser preservada, trabalhe em uma cópia.
+
+Onde se erra: a cópia é rasa. Em uma lista de listas, a de fora é nova, mas
+as de dentro continuam compartilhadas. Para copiar tudo, existe
+copy.deepcopy.

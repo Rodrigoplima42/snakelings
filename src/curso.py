@@ -8,8 +8,8 @@ from pathlib import Path
 
 @dataclass(frozen=True)
 class Exercicio:
-    """O original, a solução e as dicas ficam em conteudo/ e nunca mudam; o aluno edita a cópia que
-    está em exercicios/."""
+    """O original, a solução, as dicas e a teoria ficam em conteudo/ e nunca mudam; o aluno edita a
+    cópia que está em exercicios/."""
 
     raiz: Path
     topico: str  # 06_funcoes
@@ -45,6 +45,12 @@ class Exercicio:
         """Da mais leve para a mais direta. No arquivo, são separadas por uma linha com "~"."""
         arquivo = self.raiz / "conteudo" / "dicas" / self.topico / f"{self.nome}.txt"
         return arquivo.read_text(encoding="utf-8").strip().split("\n~\n")
+
+    @cached_property
+    def teoria(self):
+        """O que está por trás do exercício. A primeira linha é o título. Vazio se não houver."""
+        arquivo = self.raiz / "conteudo" / "teoria" / self.topico / f"{self.nome}.txt"
+        return arquivo.read_text(encoding="utf-8").strip() if arquivo.exists() else ""
 
     @property
     def entrada(self):

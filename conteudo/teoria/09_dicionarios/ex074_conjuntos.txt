@@ -1,0 +1,19 @@
+Conjuntos
+
+Um conjunto só se importa com quem está nele, e não com quantas vezes nem em
+que ordem. Acrescentar um valor que já está lá não faz nada. Por dentro, ele
+é como um dicionário só de chaves, e por isso o in é muito rápido.
+
+    len({1, 1, 2})          # 2
+    set("ana") == {"a", "n"}   # True
+    type({})                # <class 'dict'>
+
+As chaves já eram dos dicionários quando os conjuntos chegaram à linguagem.
+Para não quebrar o código que existia, {} continuou a ser um dicionário
+vazio.
+
+Transformar uma lista em conjunto é o jeito mais curto de tirar as
+repetições, mas a ordem original se perde.
+
+Onde se erra: um conjunto não tem posições, então pedir o item [0] dá
+TypeError. Para isso, volte a uma lista.

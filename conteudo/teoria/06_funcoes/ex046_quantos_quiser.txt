@@ -1,0 +1,21 @@
+O asterisco junta e separa
+
+Na definição de uma função, o * junta: pega todos os valores que sobraram e
+os coloca em uma tupla. Se não vier nenhum, a tupla fica vazia, e um laço
+sobre ela simplesmente não dá volta nenhuma.
+
+    def resto(primeiro, *outros):
+        return outros
+
+    resto(1, 2, 3)   # (2, 3)
+    resto(1)         # ()
+
+Na chamada, o * faz o contrário: separa. Ele abre uma lista e passa cada
+item como um valor diferente.
+
+    notas = [3, 8, 5]
+    print(*notas)   # 3 8 5
+
+Onde se erra: passar uma lista inteira a uma função que tem *. Ela chega
+como um valor só, dentro da tupla. Para passar os itens, use o * na chamada
+também.

@@ -1,0 +1,21 @@
+Por que fechar o arquivo
+
+Gravar no disco é lento, então o Python junta o que você escreve na memória
+e grava de uma vez. Fechar o arquivo garante que tudo foi para o disco.
+Enquanto está aberto, outra leitura pode não achar nada.
+
+O with cuida disso: ao sair do bloco, por qualquer motivo, o arquivo é
+fechado. É como um try com finally já pronto.
+
+    with open("lista.txt", "a", encoding="utf-8") as arquivo:
+        arquivo.write("café\n")
+
+    with open("lista.txt", encoding="utf-8") as arquivo:
+        for linha in arquivo:
+            print(linha.strip())   # café
+
+O "a" acrescenta no fim. O write não pula linha sozinho, daí o \n. E dizer o
+encoding evita acentos trocados em outro computador.
+
+Onde se erra: o "w" apaga o conteúdo anterior assim que o arquivo é aberto,
+mesmo que nada seja escrito.

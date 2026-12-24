@@ -1,0 +1,19 @@
+Do texto para a lista, e de volta
+
+split corta o texto no separador e devolve uma lista. Sem dizer o separador,
+ele corta em qualquer sequência de espaços e ignora os das pontas. Com um
+separador escolhido, cada um conta, e dois seguidos deixam um texto vazio no
+meio:
+
+    "a,b,,c".split(",")             # ['a', 'b', '', 'c']
+    " e ".join(["pão", "queijo"])   # 'pão e queijo'
+
+O join é do separador porque assim ele aceita qualquer coisa que se possa
+percorrer: lista, tupla, conjunto. Se fosse da lista, cada um desses tipos
+precisaria ter o seu.
+
+O separador só entra entre os itens, nunca depois do último. É por isso que
+se prefere o join a somar textos em um laço.
+
+Onde se erra: juntar números. O join só aceita textos, e com outro tipo dá
+TypeError.

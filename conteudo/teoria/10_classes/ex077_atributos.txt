@@ -1,0 +1,23 @@
+Atributos
+
+Um atributo é um dado guardado no objeto, com um ponto. Cada objeto tem os
+seus, e vars mostra todos:
+
+    class Aluno:
+        def __init__(self, nome):
+            self.nome = nome
+            self.faltas = 0
+
+    ana = Aluno("Ana")
+    ana.faltas += 1
+    vars(ana)   # {'nome': 'Ana', 'faltas': 1}
+
+Um atributo não precisa vir de um parâmetro: as faltas começam em zero para
+todo mundo.
+
+Sem o self, o nome é uma variável local do método, como em qualquer função,
+e desaparece no fim dele. O parâmetro e o atributo podem ter o mesmo nome,
+mas são duas coisas.
+
+Onde se erra: esquecer o self na hora de guardar não dá erro ali. O
+AttributeError só aparece quando alguém tenta ler o que nunca foi guardado.

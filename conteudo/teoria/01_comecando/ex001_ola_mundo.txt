@@ -1,0 +1,14 @@
+Chamar uma função
+
+print é uma função: um comando com nome, pronto para usar. Os parênteses
+entregam a ela o que deve ser mostrado, e é por isso que precisam abrir e
+fechar. O que está entre eles pode até ser outra chamada:
+
+    print(len("gato"))   # 4
+
+Antes de rodar, o Python lê o arquivo inteiro para conferir se ele faz
+sentido. Se falta um parêntese, essa leitura falha e nada roda, nem as
+linhas que estão certas. Esse tipo de problema se chama erro de sintaxe.
+
+Onde se erra: às vezes o Python só percebe a falta mais adiante, e aponta
+uma linha que está certa. Se a linha apontada parece boa, olhe a de cima.

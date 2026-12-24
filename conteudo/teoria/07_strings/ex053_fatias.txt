@@ -1,0 +1,20 @@
+Os números ficam entre as letras
+
+Em uma fatia, pense nos números como marcas entre as letras, e não em cima
+delas. A fatia é o que está entre duas marcas:
+
+     p   r   o   s   a
+    0   1   2   3   4   5
+
+    "prosa"[1:4]     # 'ros'
+    "prosa"[-2:]     # 'sa'
+    "prosa"[::-1]    # 'asorp'
+    "prosa"[2:100]   # 'osa'
+
+Daí saem duas facilidades. O tamanho é a subtração: de 1 a 4 são 3 letras. E
+t[:n] com t[n:] dão o texto inteiro, sem repetir nem perder nada.
+
+O terceiro número é o passo, e -1 anda para trás. Diferente de uma posição
+sozinha, uma fatia que passa do fim não dá erro: ela pega o que houver.
+
+As fatias valem também para listas e tuplas.

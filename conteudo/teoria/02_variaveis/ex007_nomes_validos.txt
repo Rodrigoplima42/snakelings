@@ -1,0 +1,18 @@
+Como o Python reconhece um nome
+
+Ao ler o código, o Python separa números, nomes e sinais pelo primeiro
+caractere. Se é um algarismo, vem um número. É por isso que um nome não pode
+começar com algarismo, mas pode ter algarismos depois.
+
+Outras duas regras: maiúsculas e minúsculas fazem diferença, e as palavras
+da própria linguagem, como if, for e class, não podem ser usadas como nome.
+
+    nota1 = 8
+    Nota1 = 5
+    nota1 == Nota1   # False
+
+Acentos são aceitos, mas muita gente evita, para o código poder ser digitado
+em qualquer teclado.
+
+Onde se erra: usar hífen, como em nota-final. O Python lê isso como uma
+subtração: nota menos final.

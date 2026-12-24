@@ -1,0 +1,19 @@
+O que acontece com a contagem
+
+Por dentro, o for guarda só a posição em que está. Quando um item é
+removido, todos os seguintes andam uma casa para trás. Na volta seguinte, o
+for avança, e o item que ocupou o lugar do removido nunca é visto.
+
+    letras = ["a", "b", "c", "d"]
+    for letra in letras:
+        letras.remove(letra)
+    letras   # ['b', 'd']
+
+O laço deveria esvaziar a lista, mas pulou metade.
+
+O engano é traiçoeiro porque às vezes dá certo: só falha quando dois itens a
+remover estão lado a lado.
+
+Montar uma lista nova evita tudo isso e ainda é mais rápido, porque cada
+remoção no meio obriga a deslocar o resto. Outra saída é percorrer uma cópia
+enquanto se altera a original.

@@ -1,0 +1,20 @@
+Potência, e o que o ^ faz de verdade
+
+O ** eleva um número a outro. Com expoente quebrado, ele tira raízes: elevar
+a meio é a raiz quadrada.
+
+    2 ** 10    # 1024
+    9 ** 0.5   # 3.0
+    -3 ** 2    # -9
+
+O último engana. A potência vem antes do sinal de menos, então a conta é -(3
+** 2). Para elevar o -3, escreva (-3) ** 2.
+
+O ^ é o "ou exclusivo": compara os números em binário, algarismo por
+algarismo, e marca 1 onde eles são diferentes. Por exemplo, 5 é 101 e 1 é
+001. A diferença é 100, que é 4:
+
+    5 ^ 1   # 4
+
+Como ele também dá um número, o engano não causa erro nenhum: só um
+resultado estranho.

@@ -1,0 +1,21 @@
+Os métodos que o Python chama
+
+Nomes com dois _ de cada lado são combinados com a linguagem. Quando você
+escreve len(x), o Python chama x.__len__(). Quando compara com ==, chama
+__eq__. Assim, os seus objetos passam a funcionar com o que já existe.
+
+    class Caixa:
+        def __init__(self, itens):
+            self.itens = itens
+
+        def __len__(self):
+            return len(self.itens)
+
+    len(Caixa(["bola", "corda"]))   # 2
+
+O __str__ responde à pergunta "como você aparece para uma pessoa?". Ele vale
+para o print, para str() e para as chaves de uma f-string.
+
+Onde se erra: ele deve devolver um texto com return, e não fazer um print.
+Outro engano é o nome com um _ só de cada lado: vira um método comum, que
+ninguém chama.

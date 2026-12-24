@@ -1,0 +1,19 @@
+Filtrar e transformar
+
+O if no fim da compreensão é um filtro: só os itens que passam por ele
+entram na lista nova, que pode ficar menor ou até vazia.
+
+    palavras = ["sol", "nuvem", "mar"]
+    [p for p in palavras if len(p) == 3]          # ['sol', 'mar']
+    [p.upper() for p in palavras if len(p) == 3]  # ['SOL', 'MAR']
+
+No segundo, as duas coisas acontecem juntas: o filtro escolhe, e a parte
+antes do for transforma os escolhidos.
+
+Existe outro if, com else, que vai antes do for. Ele não filtra: escolhe
+entre dois resultados, e a lista mantém o tamanho.
+
+    ["alto" if n > 5 else "baixo" for n in [3, 8]]   # ['baixo', 'alto']
+
+Onde se erra: trocar os lugares. Um if sem else antes do for é erro de
+sintaxe, e um else depois dele também.

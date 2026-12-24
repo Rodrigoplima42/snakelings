@@ -1,0 +1,20 @@
+Texto e estrutura
+
+Um arquivo ou uma resposta da internet é só uma sequência de caracteres.
+Para usar os dados, é preciso transformá-los em dicionários e listas. O JSON
+é a convenção para escrever essas estruturas como texto.
+
+    import json
+
+    json.dumps({"ok": True, "obs": None})   # '{"ok": true, "obs": null}'
+    json.loads("[1, 2.5]")                  # [1, 2.5]
+
+O s de dumps e loads é de string. As versões sem ele, dump e load, trabalham
+direto com um arquivo.
+
+O JSON não é Python: usa true, false e null, só aceita aspas duplas e não
+permite vírgula depois do último item. Na ida, uma tupla vira lista, e toda
+chave vira texto.
+
+Onde se erra: trocar a direção. Se o resultado é um texto cheio de barras e
+aspas, um texto foi convertido em texto outra vez.

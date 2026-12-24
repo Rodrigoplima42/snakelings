@@ -1,0 +1,19 @@
+A condição e o bloco
+
+O if avalia a condição, que vira verdadeiro ou falso, e com isso decide se
+roda o bloco. Se for falso, o programa pula o bloco e segue pela linha
+seguinte a ele.
+
+    saldo = 50
+    if saldo < 100:
+        print("Saldo baixo")
+    print("Fim do extrato")
+
+Os dois pontos dizem "aqui embaixo vem um bloco". Você vai vê-los em tudo o
+que tem bloco: if, else, for, while, def, class.
+
+Não é preciso colocar parênteses em volta da condição, como em outras
+linguagens. Pode, mas o costume é não usar.
+
+Onde se erra: esquecer os dois pontos é o erro de sintaxe mais comum do
+Python. A mensagem costuma dizer isso com todas as letras: expected ':'.

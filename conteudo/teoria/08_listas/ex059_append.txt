@@ -1,0 +1,18 @@
+Listas mudam no lugar
+
+Listas são mutáveis: dá para acrescentar, trocar e tirar itens sem criar
+outra. Os métodos que fazem isso alteram a própria lista e devolvem None,
+justamente para deixar claro que não há uma lista nova.
+
+    fila = ["Ana", "Rui"]
+    fila.insert(0, "Zé")
+    fila         # ['Zé', 'Ana', 'Rui']
+    fila.pop()   # 'Rui'
+    fila         # ['Zé', 'Ana']
+
+O pop é a exceção: tira o último item e o devolve, porque é ele que
+interessa.
+
+É o contrário dos textos. Lá, é preciso guardar o resultado. Aqui, guardar o
+resultado troca a sua lista por None, e ela se perde. O erro só aparece no
+uso seguinte, com uma mensagem sobre NoneType.
