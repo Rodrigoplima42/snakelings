@@ -16,7 +16,7 @@ LIMITE_SAIDA = 50_000  # bytes
 
 # Memória em KB e tempo de processador em segundos. O segundo só serve para o caso de o snakelings
 # ser morto e deixar para trás um exercício que não termina.
-COM_LIMITES = 'ulimit -v 1500000 -t 20; exec "$0" "$@"'
+COM_LIMITES = 'ulimit -v 1500000; ulimit -t 20; exec "$0" "$@"'
 
 
 class Situacao(Enum):
